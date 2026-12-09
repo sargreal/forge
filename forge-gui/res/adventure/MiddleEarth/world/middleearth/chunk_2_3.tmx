@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1918">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1920">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJztziEBAAAIA7DXon8xGlxgMFuCJQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQDPfAc4WwnsAOg==
+   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1938,30 +1938,30 @@
    </properties>
    <point/>
   </object>
-  <object id="2" name="ME Moria" type="poi" x="2307" y="734">
-   <properties>
-    <property name="displayName" value="Moria"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="3" name="ME Tharbad" type="poi" x="614" y="2378">
-   <properties>
-    <property name="displayName" value="Tharbad"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="1916" name="ME Dunlending Village" type="poi" x="2088" y="1768">
+  <object id="1916" name="ME Dunlending Village" type="poi" x="2315.01" y="1579.47">
    <properties>
     <property name="displayName" value="Dunlending Village"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="1917" name="ME Dunlending Hillfort" type="poi" x="1912" y="2328">
+  <object id="1917" name="ME Dunlending Hillfort" type="poi" x="2054.36" y="1797.03">
    <properties>
     <property name="displayName" value="Dunlending Hill-fort"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1918" name="ME Brigand Cave" type="poi" x="215.467" y="1458.25">
+   <properties>
+    <property name="displayName" value="Brigand Cave"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1919" name="ME Tharbad" type="poi" x="1282.73" y="1162.89">
+   <properties>
+    <property name="displayName" value="Tharbad"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

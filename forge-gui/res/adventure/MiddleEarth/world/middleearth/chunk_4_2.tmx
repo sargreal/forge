@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1877">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1881">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150" visible="0">
   <data encoding="base64" compression="zlib">
-   eJzt2tFqwkAURdH8Vv7/x0qhfRFro5kzd5i7FvjqBM4mUfE4qHD+vEa+H4zuQFd8S3SlLRIN6ApdkaArRkt9FtJVb6n9ddWbrkhIdqWtvpLb66ovXTFa+lmlq57Su+uqJ12RMKMrbfUzY3Nd9TLrXqKrXmbtratedEWCrkjQFQkzu9JWD7O31lUPs3fWVQ+6IkFXJOiKhIqutLW3qo11tbeqfXW1N12RoCsSdEVCZVfa2lP1trraU/Wu1eeTUb1r9flkVO9afT4Z1btWn09G9a7V5zNe9XfBVa6Bcc5jnU1XuAbG0BUJ57FOW9Xnk1Hdl672VtWXrnqY3dcKz2LmmdmXrvqZ0Zeu+kr2pSsSfemKXyP70hWPRrSlK565e+/yWwOv3OlLV/znk750xVXv9KUr3nWlL13xqVd96Yq7nvXlOyGjPP6/UFuMpCtSdEXKX89F9zPStEcVzQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFzzBZYKMMQ=
+   eJzt18ENgDAMBEG3lf4bowF+xDmLzDRwSF6BqAIAAAAAAAAAAAAAAAAAAAAAAAAAAODNunyfHum7pvfpkb5rep8e6bum9+mRvmt6n/1W5e864RnYZ9Wcm054BvbQFR1WzWkrvU+PdF+6+rdUX7q6w+m+JnyLOedkX7q6z4m+dHWvzr50Rfr/kX/TF520RRfvLjppCwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL57AB87Dno=
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1892,23 +1892,51 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_4_2.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="ME Lake-town" type="poi" x="1380" y="699">
+  <object id="1" name="ME Lake-town" type="poi" x="2228" y="1853.52">
    <properties>
     <property name="displayName" value="Lake-town"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="2" name="ME Spider Cave" type="poi" x="197" y="196">
+  <object id="2" name="ME Spider Cave" type="poi" x="947.67" y="1505.2">
    <properties>
     <property name="displayName" value="Spider Hollow"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="3" name="ME Wilderland Town" type="poi" x="1960" y="1002">
+  <object id="3" name="ME Wilderland Town" type="poi" x="2307.85" y="1656.62">
    <properties>
     <property name="displayName" value="Riverside"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1877" name="ME Dale" type="poi" x="2224.82" y="1492.46">
+   <properties>
+    <property name="displayName" value="Dale"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1878" name="Mountain Capital" type="poi" x="2300" y="1320">
+   <properties>
+    <property name="displayName" value="Erebor"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1879" name="ME Thranduils Halls" type="poi" x="1252" y="1300.64">
+   <properties>
+    <property name="displayName" value="Thranduil's Halls"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1880" name="ME Spider Nest" type="poi" x="1376.23" y="1876.68">
+   <properties>
+    <property name="displayName" value="Spider Nest"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

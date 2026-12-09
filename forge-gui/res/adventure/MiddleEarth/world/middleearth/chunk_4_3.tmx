@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="2162">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="2163">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
@@ -2179,9 +2179,16 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_4_3.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="ME Woodmen Town" type="poi" x="251" y="248">
+  <object id="1" name="ME Woodmen Town" type="poi" x="784.889" y="263.146">
    <properties>
     <property name="displayName" value="Woodmen-town"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="2162" name="ME Dol Guldur" type="poi" x="730.784" y="1067.78">
+   <properties>
+    <property name="displayName" value="Dol Guldur"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

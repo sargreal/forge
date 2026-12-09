@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1947">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1948">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
  <layer id="1" name="Biomes" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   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
+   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
   </data>
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJzt1cEJwCAUBUHbsv/GcvEQQo4umDADrwKX7xi8mWuwm64o6IqCv5CKrii4WVR0RcHNoqIrCm4WFV1R0BUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwJnmbbCLrv5lHji+zzsCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8HQBJOcNlg==
+   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1959,44 +1959,44 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_3_4.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="ME Derndingle" type="poi" x="330" y="216">
-   <properties>
-    <property name="displayName" value="Derndingle"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="2" name="ME Edoras" type="poi" x="808" y="1678">
+  <object id="2" name="ME Edoras" type="poi" x="793.316" y="1093.57">
    <properties>
     <property name="displayName" value="Edoras"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="3" name="ME Helms Deep" type="poi" x="248" y="1689">
+  <object id="3" name="ME Helms Deep" type="poi" x="24.7202" y="958.942">
    <properties>
     <property name="displayName" value="Helm's Deep"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="4" name="ME Paths of the Dead" type="poi" x="659" y="2119">
+  <object id="4" name="ME Paths of the Dead" type="poi" x="651.213" y="1469.57">
    <properties>
     <property name="displayName" value="Paths of the Dead"/>
     <property name="spriteIndex" type="int" value="3"/>
    </properties>
    <point/>
   </object>
-  <object id="5" name="ME Rohan Town" type="poi" x="1179" y="167">
+  <object id="5" name="ME Rohan Town" type="poi" x="949.905" y="567.916">
    <properties>
     <property name="displayName" value="Westfold Steading"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="6" name="ME Uruk Camp" type="poi" x="1341" y="954">
+  <object id="6" name="ME Uruk Camp" type="poi" x="508.464" y="306.498">
    <properties>
     <property name="displayName" value="Uruk-hai Camp"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1947" name="ME Isengard" type="poi" x="34.9578" y="51.4086">
+   <properties>
+    <property name="displayName" value="Isengard"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="2122">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="2126">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJzt20EKgzAURdFsy/1vrFNH1pY88T/OAef5yTWlha4FAAAAAAAAAAAAAAAAAACw1nF6YBddkaArkrRFirZI8blIkrZI0RYp2iJFW6RoixRtkeJ3CJK0RYq2SNEWKdoiRVuk+K5IkrZI0RYp2iJFW6RoixRtkaItAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHi34/TALroiQVckaIoETbGbu4oETbGbu4oETbGbu4oETbGbu4oETb3T5HNxV73T9HOZvPZmk89l+jvRavq5TF57q4amJq+/1fQzmb7+Rg3v+vT1t2lpavoMbRrOo2GGJg3vecMMTVrO49sM/jPxrIZ9vtOLrp7Tss93ZtDVM1r2+Je7iryWfb6awx31rJa9vpqjZca3O9Z/7+8HUdQh2Q==
+   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -2134,44 +2134,54 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_1_2.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="Forest Capital" type="poi" x="788" y="2328">
+  <object id="1" name="Forest Capital" type="poi" x="1466.85" y="1865.01">
    <properties>
     <property name="displayName" value="Hobbiton"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="2" name="ME Eriador Town" type="poi" x="1929" y="422">
+  <object id="2" name="ME Eriador Town" type="poi" x="1828.05" y="1166.48">
    <properties>
     <property name="displayName" value="Ranger Outpost"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="3" name="ME Fornost" type="poi" x="1842" y="393">
-   <properties>
-    <property name="displayName" value="Fornost Ruins"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="4" name="ME Ruffian Camp" type="poi" x="1899" y="2390">
-   <properties>
-    <property name="displayName" value="Ruffian Camp"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="5" name="ME Shire Town" type="poi" x="821" y="1955">
+  <object id="5" name="ME Shire Town" type="poi" x="2235.04" y="2127.65">
    <properties>
     <property name="displayName" value="Bucklebury"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="6" name="ME Wolf Den Eriador" type="poi" x="634" y="934">
+  <object id="6" name="ME Wolf Den Eriador" type="poi" x="1088.26" y="896.145">
    <properties>
     <property name="displayName" value="Wolf Den"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="2122" name="Start" type="start" x="1239.98" y="1867.06">
+   <point/>
+  </object>
+  <object id="2123" name="Spawn" type="poi" x="1202.8" y="1943.03">
+   <properties>
+    <property name="displayName" value="Wizard's Hollow"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="2124" name="ME Shire Town" type="poi" x="1180" y="1531.48">
+   <properties>
+    <property name="displayName" value="Bindbole Wood"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="2125" name="ME Shire Town" type="poi" x="2380.27" y="2033.4">
+   <properties>
+    <property name="displayName" value="Newbury"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1856">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1857">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
@@ -1872,16 +1872,16 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_2_1.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="ME Carn Dum" type="poi" x="1426" y="1412">
+  <object id="2" name="ME Lossoth Village" type="poi" x="1304.41" y="1265.42">
    <properties>
-    <property name="displayName" value="Carn Dum"/>
+    <property name="displayName" value="Lossoth Village"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="2" name="ME Lossoth Village" type="poi" x="950" y="501">
+  <object id="1856" name="ME Carn Dum" type="poi" x="1148.06" y="1824.68">
    <properties>
-    <property name="displayName" value="Lossoth Village"/>
+    <property name="displayName" value="Carn Dum"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

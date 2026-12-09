@@ -1713,14 +1713,7 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_3_1.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="ME Eagles Eyrie" type="poi" x="83" y="1444">
-   <properties>
-    <property name="displayName" value="Eagles' Eyrie"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="2" name="ME Gundabad" type="poi" x="217" y="1016">
+  <object id="2" name="ME Gundabad" type="poi" x="382.326" y="2088.39">
    <properties>
     <property name="displayName" value="Mount Gundabad"/>
     <property name="spriteIndex" type="int" value="3"/>
@@ -1734,7 +1727,7 @@
    </properties>
    <point/>
   </object>
-  <object id="4" name="ME Orc Hold Grey Mountains" type="poi" x="1695" y="1171">
+  <object id="4" name="ME Orc Hold Grey Mountains" type="poi" x="1963.1" y="2292.54">
    <properties>
     <property name="displayName" value="Orc-hold"/>
     <property name="spriteIndex" type="int" value="2"/>

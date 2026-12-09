@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="2">
  <tileset firstgid="1" source="biomes.tsx"/>
- <tileset firstgid="49" source="roads.tsx"/>
- <tileset firstgid="50" source="clutter.tsx"/>
+ <tileset firstgid="57" source="roads.tsx"/>
+ <tileset firstgid="58" source="clutter.tsx"/>
  <layer id="1" name="Biomes" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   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
+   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
   </data>
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
@@ -17,5 +17,13 @@
  <imagelayer id="5" name="Reference" opacity="0.5">
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_6_4.png" width="2400" height="2400"/>
  </imagelayer>
- <objectgroup id="2" name="POI"/>
+ <objectgroup id="2" name="POI">
+  <object id="1" name="ME Orc Camp Lithui" type="poi" x="206.81" y="1283.88">
+   <properties>
+    <property name="displayName" value="Orc Camp"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
 </map>

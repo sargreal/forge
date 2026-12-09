@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJzt1rENACAMA8Gslf0Xo6GiQUQRae4kb/CFIwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAmJR70C0fBt20x5Rf7emYU0d7uqLC5wMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIC7BUu+DV0=
+   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1990,21 +1990,14 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_5_2.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="ME Easterling Camp" type="poi" x="1595" y="2026">
-   <properties>
-    <property name="displayName" value="Easterling Camp"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="2" name="ME Warg Den" type="poi" x="19" y="821">
+  <object id="2" name="ME Warg Den" type="poi" x="159.693" y="523.381">
    <properties>
     <property name="displayName" value="Warg Den"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="3" name="ME Wilderland Town" type="poi" x="742" y="1123">
+  <object id="3" name="ME Wilderland Town" type="poi" x="1007.15" y="1788.58">
    <properties>
     <property name="displayName" value="Upper Vale"/>
     <property name="spriteIndex" type="int" value="0"/>

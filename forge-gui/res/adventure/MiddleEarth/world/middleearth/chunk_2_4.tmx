@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1753">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1755">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJzt1EEOgzAMBEC+xf8/1mMjoBWlMTjOjMSZON7ssuSzHnxw1accyRZXnOkl3cVZV7IiW3zzTz50F1s9MyFbRHWM7prTXXuXrTk80SO6q64Mu336//STIU+tbOfhN9n3l/ls7GXPU2uks85s1B2Neu7qKrz7CjNUUXEX1eYZScU8tarPl81s9z3TrE+YLU+tmWeP4k7f3EMf7nHPOyOSbBFFdxFJtoiiu4gkW0TRXUSSLaLoLiLJFlG23aXL6Gk9+KAHuQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2HsB6KEhLg==
+   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1767,30 +1767,30 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_2_4.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="ME Dunland Town" type="poi" x="1412" y="502">
+  <object id="1" name="ME Dunland Town" type="poi" x="1784.35" y="-240.511">
    <properties>
     <property name="displayName" value="Dunland Hold"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="2" name="ME Dunlending Hold" type="poi" x="48" y="1199">
+  <object id="2" name="ME Dunlending Hold" type="poi" x="1978.76" y="67.1758">
    <properties>
     <property name="displayName" value="Dunlending Hold"/>
     <property name="spriteIndex" type="int" value="1"/>
    </properties>
    <point/>
   </object>
-  <object id="3" name="ME Isengard" type="poi" x="2228" y="629">
+  <object id="1752" name="ME Wolf-Gate Camp" type="poi" x="2275.72" y="203.377">
    <properties>
-    <property name="displayName" value="Isengard"/>
+    <property name="displayName" value="Wolf-Gate Camp"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="1752" name="ME Wolf-Gate Camp" type="poi" x="2392" y="56">
+  <object id="1754" name="ME Mountain Cave" type="poi" x="1881.94" y="1668.89">
    <properties>
-    <property name="displayName" value="Wolf-Gate Camp"/>
+    <property name="displayName" value="Mountain Cave"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
