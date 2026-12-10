@@ -17,7 +17,7 @@
   "offsetY": -0.01071
  },
  {
-  "name": "Forest Capital",
+  "name": "ME Hobbiton",
   "displayName": "Hobbiton",
   "type": "capital",
   "count": 1,
@@ -47,7 +47,7 @@
   }
  },
  {
-  "name": "Island Capital",
+  "name": "ME Rivendell",
   "displayName": "Rivendell",
   "type": "capital",
   "count": 1,
@@ -65,7 +65,7 @@
   "offsetY": -0.10488
  },
  {
-  "name": "Plains Capital",
+  "name": "ME Minas Tirith",
   "displayName": "Minas Tirith",
   "type": "capital",
   "count": 1,
@@ -83,7 +83,7 @@
   "offsetY": 0.09631
  },
  {
-  "name": "Mountain Capital",
+  "name": "ME Erebor",
   "displayName": "Erebor",
   "type": "capital",
   "count": 1,
@@ -101,7 +101,7 @@
   "offsetY": 0.01087
  },
  {
-  "name": "Swamp Capital",
+  "name": "ME Umbar",
   "displayName": "Umbar",
   "type": "capital",
   "count": 1,
@@ -1351,7 +1351,7 @@
   "offsetY": 0.09459
  },
  {
-  "name": "Black Castle",
+  "name": "ME Barad-dur",
   "displayName": "Barad-dur",
   "type": "castle",
   "count": 1,

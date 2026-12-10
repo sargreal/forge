@@ -79,13 +79,13 @@
   <object id="65" name="Start" type="start" x="184.5" y="460.5">
    <point/>
   </object>
-  <object id="66" name="Barad-dur" type="Black Castle" x="776.8125" y="714.25">
+  <object id="66" name="Barad-dur" type="ME Barad-dur" x="776.8125" y="714.25">
    <point/>
   </object>
-  <object id="67" name="Hobbiton" type="Forest Capital" x="199.25" y="445.5">
+  <object id="67" name="Hobbiton" type="ME Hobbiton" x="199.25" y="445.5">
    <point/>
   </object>
-  <object id="68" name="Rivendell" type="Island Capital" x="423.5625" y="402.75">
+  <object id="68" name="Rivendell" type="ME Rivendell" x="423.5625" y="402.75">
    <point/>
   </object>
   <object id="69" name="Vale Steading" type="ME Anduin Town" x="525.375" y="425.4375">
@@ -166,10 +166,10 @@
   <object id="94" name="Last Bridge" type="ME Eriador Town" x="332.8125" y="380.75">
    <point/>
   </object>
-  <object id="95" name="Mithlond Quay" type="ME Forlindon Town" x="45.875" y="386.3125">
+  <object id="95" name="Forlond" type="ME Forlindon Town" x="45.875" y="386.3125">
    <point/>
   </object>
-  <object id="96" name="Elf-haven" type="ME Forlindon Town" x="49.875" y="304.6875">
+  <object id="96" name="Harlond" type="ME Forlindon Town" x="49.875" y="304.6875">
    <point/>
   </object>
   <object id="97" name="Fornost Ruins" type="ME Fornost" x="265.125" y="324.5625">
@@ -346,7 +346,7 @@
   <object id="154" name="Riverside" type="ME Wilderland Town" x="722.5" y="362.625">
    <point/>
   </object>
-  <object id="155" name="Upper Vale" type="ME Wilderland Town" x="796.375" y="370.1875">
+  <object id="155" name="Rhosgobel" type="ME Wilderland Town" x="796.375" y="370.1875">
    <point/>
   </object>
   <object id="156" name="Withered Heath" type="ME Withered Heath" x="644.25" y="219.6875">
@@ -358,16 +358,16 @@
   <object id="158" name="Woodmen-town" type="ME Woodmen Town" x="615.6875" y="465.5">
    <point/>
   </object>
-  <object id="159" name="Erebor" type="Mountain Capital" x="699.125" y="262.8125">
+  <object id="159" name="Erebor" type="ME Erebor" x="699.125" y="262.8125">
    <point/>
   </object>
-  <object id="160" name="Minas Tirith" type="Plains Capital" x="595.3125" y="758.6875">
+  <object id="160" name="Minas Tirith" type="ME Minas Tirith" x="595.3125" y="758.6875">
    <point/>
   </object>
   <object id="161" name="Wizard's Hollow" type="Spawn" x="184.5625" y="458.0625">
    <point/>
   </object>
-  <object id="162" name="Umbar" type="Swamp Capital" x="452.9375" y="964.5">
+  <object id="162" name="Umbar" type="ME Umbar" x="452.9375" y="964.5">
    <point/>
   </object>
  </objectgroup>

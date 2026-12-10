@@ -124,7 +124,7 @@
    "name": ""
   },
   "description": "Rune of the White Tree. Teleports you to Minas Tirith.",
-  "commandOnUse": "teleport to poi \"Plains Capital\"",
+  "commandOnUse": "teleport to poi \"ME Minas Tirith\"",
   "iconName": "WhiteRune",
   "shardsNeeded": 1,
   "cost": 100
@@ -137,7 +137,7 @@
    "name": ""
   },
   "description": "Rune of the Corsairs. Teleports you to Umbar.",
-  "commandOnUse": "teleport to poi \"Swamp Capital\"",
+  "commandOnUse": "teleport to poi \"ME Umbar\"",
   "iconName": "BlackRune",
   "shardsNeeded": 1,
   "cost": 100
@@ -150,7 +150,7 @@
    "name": ""
   },
   "description": "Rune of Imladris. Teleports you to Rivendell.",
-  "commandOnUse": "teleport to poi \"Island Capital\"",
+  "commandOnUse": "teleport to poi \"ME Rivendell\"",
   "iconName": "BlueRune",
   "shardsNeeded": 1,
   "cost": 100
@@ -163,7 +163,7 @@
    "name": ""
   },
   "description": "Rune of Durin. Teleports you to Erebor.",
-  "commandOnUse": "teleport to poi \"Mountain Capital\"",
+  "commandOnUse": "teleport to poi \"ME Erebor\"",
   "iconName": "RedRune",
   "shardsNeeded": 1,
   "cost": 100
@@ -176,7 +176,7 @@
    "name": ""
   },
   "description": "Rune of the Shire. Teleports you to Hobbiton.",
-  "commandOnUse": "teleport to poi \"Forest Capital\"",
+  "commandOnUse": "teleport to poi \"ME Hobbiton\"",
   "iconName": "GreenRune",
   "shardsNeeded": 1,
   "cost": 100

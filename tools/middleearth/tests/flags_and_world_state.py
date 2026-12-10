@@ -7,7 +7,7 @@ normal play never sets (see docs/MiddleEarth/notes/story-engine-run1.md):
   - `spawnCondition` on a map object: forest_capital.tmx is patched for the test and restored afterwards;
   - shop reward `condition`: GreenItems (Hobbiton Provisions) sells Lembas only with character flag test_shop;
   - biome `enemyOverrides` in the Shire (add / replace / remove), checked in /state and by real spawns;
-  - POI `questFlagsToDeactivate` and `condition` on Forest Capital.
+  - POI `questFlagsToDeactivate` and `condition` on ME Hobbiton.
 
 Usage: tools/middleearth/tests/flags_and_world_state.py [--keep]  (own game unless one answers; DISPLAY_NUM)
 """
@@ -38,8 +38,8 @@ def enter_hobbiton(g):
     if s["location"].get("where") != "overworld":
         con(g, "leave")
         g.wait("onOverworld", 20000)
-    con(g, "teleport to poi 'Forest Capital'")
-    r = g.interact(poi="Forest Capital")
+    con(g, "teleport to poi 'ME Hobbiton'")
+    r = g.interact(poi="ME Hobbiton")
     check(r["reason"] == "sceneChanged", "could not enter Hobbiton: %s" % r)
     g.wait("inMap=forest_capital.tmx", 20000)
 
@@ -61,7 +61,7 @@ def biome_enemies(g):
     return g.state()["location"].get("biomeEnemies")
 
 
-def poi_active(g, name="Forest Capital"):
+def poi_active(g, name="ME Hobbiton"):
     pois = [o for o in g.state()["objects"] if o["type"] == "poi" and o["name"] == name]
     check(pois, "POI %s not in /state objects" % name)
     return pois[0]["active"]
@@ -143,15 +143,15 @@ def run_patched(g):
     con(g, "flag set character test_enemy_override 0")
     check(biome_enemies(g) == base, "override cache not reset: %s" % biome_enemies(g))
 
-    check(poi_active(g) is True, "Forest Capital should be active")
+    check(poi_active(g) is True, "ME Hobbiton should be active")
     con(g, "flag set quest test_hide_poi 1")
-    check(poi_active(g) is False, "questFlagsToDeactivate did not hide Forest Capital")
+    check(poi_active(g) is False, "questFlagsToDeactivate did not hide ME Hobbiton")
     con(g, "flag set quest test_hide_poi 0")
-    check(poi_active(g) is True, "Forest Capital should be back")
+    check(poi_active(g) is True, "ME Hobbiton should be back")
     con(g, "flag set character test_hide_poi_c 1")
-    check(poi_active(g) is False, "POI condition did not hide Forest Capital")
+    check(poi_active(g) is False, "POI condition did not hide ME Hobbiton")
     con(g, "flag set character test_hide_poi_c 0")
-    check(poi_active(g) is True, "Forest Capital should be back (condition)")
+    check(poi_active(g) is True, "ME Hobbiton should be back (condition)")
     step("POI questFlagsToDeactivate and condition ok")
 
 

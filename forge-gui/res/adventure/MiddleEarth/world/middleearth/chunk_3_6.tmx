@@ -1014,7 +1014,7 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_3_6.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="Swamp Capital" type="poi" x="1631.75" y="2032">
+  <object id="1" name="ME Umbar" type="poi" x="1631.75" y="2032">
    <properties>
     <property name="displayName" value="Umbar"/>
     <property name="spriteIndex" type="int" value="0"/>
