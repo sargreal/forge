@@ -1989,7 +1989,7 @@
    </properties>
    <point/>
   </object>
-  <object id="1925" name="Plains Capital" type="poi" x="906.977" y="2165.12">
+  <object id="1925" name="ME Minas Tirith" type="poi" x="906.977" y="2165.12">
    <properties>
     <property name="displayName" value="Minas Tirith"/>
     <property name="spriteIndex" type="int" value="0"/>

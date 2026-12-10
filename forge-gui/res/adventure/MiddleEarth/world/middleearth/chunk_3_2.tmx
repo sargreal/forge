@@ -2000,7 +2000,7 @@
    </properties>
    <point/>
   </object>
-  <object id="1954" name="Island Capital" type="poi" x="604.078" y="1816.08">
+  <object id="1954" name="ME Rivendell" type="poi" x="604.078" y="1816.08">
    <properties>
     <property name="displayName" value="Rivendell"/>
     <property name="spriteIndex" type="int" value="0"/>

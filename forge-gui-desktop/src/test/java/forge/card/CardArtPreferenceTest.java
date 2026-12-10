@@ -158,15 +158,18 @@ public class CardArtPreferenceTest extends CardMockTestCase {
             for (CardArtPreference pref : CardArtPreference.values()) {
                 int rank = pref.getEditionRank(ed);
                 if (!pref.blackBorderOnly) {
-                    assertEquals(rank, CardArtPreference.RANK_ORIGINAL, "only Black Border ranks editions: " + ed.getCode());
+                    // Fork (Middle-earth): Original Art ranks Type=Other sets (the backdated MEAR reprints) last.
+                    int expected = !pref.latestFirst && ed.getType() == Type.OTHER
+                            ? CardArtPreference.RANK_COMPILATION : CardArtPreference.RANK_ORIGINAL;
+                    assertEquals(rank, expected, "only Black Border ranks editions (and Original Art Type=Other): " + ed.getCode());
                     continue;
                 }
                 Type type = ed.getType();
                 if (type == Type.CORE || type == Type.EXPANSION) {
                     assertEquals(rank, CardArtPreference.RANK_ORIGINAL, ed.getCode());
                     sawOriginal = true;
-                } else if (EnumSet.of(Type.REPRINT, Type.PROMO, Type.COLLECTOR_EDITION, Type.ONLINE,
-                        Type.BOXED_SET, Type.DUEL_DECK).contains(type)) {
+                } else if (type == Type.OTHER || EnumSet.of(Type.REPRINT, Type.PROMO, Type.COLLECTOR_EDITION, Type.ONLINE,
+                        Type.BOXED_SET, Type.DUEL_DECK).contains(type)) { // Type=Other: fork rule, see CardDb
                     assertEquals(rank, CardArtPreference.RANK_COMPILATION, ed.getCode());
                     sawCompilation = true;
                 } else {
@@ -236,7 +239,9 @@ public class CardArtPreferenceTest extends CardMockTestCase {
                 continue;
             }
             long newest = prints.stream().mapToLong(pc -> edition(pc).getDate().getTime()).max().orElseThrow();
-            long oldest = prints.stream().mapToLong(pc -> edition(pc).getDate().getTime()).min().orElseThrow();
+            // Original Art ranks Type=Other sets last (fork: the backdated MEAR reprints), so the oldest regular print wins.
+            long oldest = prints.stream().filter(pc -> edition(pc).getType() != CardEdition.Type.OTHER)
+                    .mapToLong(pc -> edition(pc).getDate().getTime()).min().orElseThrow();
             assertEquals(edition(cardDb.getCardFromEditions(name, CardArtPreference.LATEST_ART_ALL_EDITIONS))
                     .getDate().getTime(), newest, name + " latest");
             assertEquals(edition(cardDb.getCardFromEditions(name, CardArtPreference.ORIGINAL_ART_ALL_EDITIONS))

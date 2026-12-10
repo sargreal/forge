@@ -263,11 +263,11 @@ FORDS = {
 # --------------------------------------------------------------------------------------------
 POI_ANCHORS = {
     "Spawn": (0.205, 0.345, 0.004),
-    "Forest Capital": (0.22, 0.33, 0.005),         # Hobbiton
-    "Island Capital": (0.468, 0.282, 0.004),       # Rivendell
-    "Plains Capital": (0.66, 0.674, 0.004),        # Minas Tirith
-    "Mountain Capital": (0.778, 0.125, 0.005),     # Erebor
-    "Swamp Capital": (0.5, 0.905, 0.006),          # Umbar
+    "ME Hobbiton": (0.22, 0.33, 0.005),         # Hobbiton
+    "ME Rivendell": (0.468, 0.282, 0.004),       # Rivendell
+    "ME Minas Tirith": (0.66, 0.674, 0.004),        # Minas Tirith
+    "ME Erebor": (0.778, 0.125, 0.005),     # Erebor
+    "ME Umbar": (0.5, 0.905, 0.006),          # Umbar
     "ME Bree": (0.318, 0.33, 0.004),
     "ME Grey Havens": (0.103, 0.38, 0.003),
     "ME Thorins Halls": (0.108, 0.225, 0.004),
@@ -306,7 +306,7 @@ POI_ANCHORS = {
     "ME Paths of the Dead": (0.545, 0.647, 0.003),
     "ME Osgiliath": (0.694, 0.66, 0.003),
     "ME Dead Marshes": (0.672, 0.56, 0.005),
-    "Black Castle": (0.865, 0.63, 0.005),          # Barad-dûr
+    "ME Barad-dur": (0.865, 0.63, 0.005),          # Barad-dûr
     "ME Mount Doom": (0.8, 0.67, 0.005),
     "ME Minas Morgul": (0.731, 0.665, 0.004),
     "ME Cirith Ungol": (0.735, 0.715, 0.004),

@@ -600,7 +600,7 @@
   </object>
   <object id="574" name="ME Wilderland Town" type="poi" x="1055.99" y="294.695">
    <properties>
-    <property name="displayName" value="Upper Vale"/>
+    <property name="displayName" value="Rhosgobel"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

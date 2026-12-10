@@ -1920,7 +1920,7 @@
    </properties>
    <point/>
   </object>
-  <object id="1878" name="Mountain Capital" type="poi" x="2300" y="1320">
+  <object id="1878" name="ME Erebor" type="poi" x="2300" y="1320">
    <properties>
     <property name="displayName" value="Erebor"/>
     <property name="spriteIndex" type="int" value="0"/>

@@ -1576,7 +1576,7 @@
    </properties>
    <point/>
   </object>
-  <object id="1549" name="Black Castle" type="poi" x="1445.78" y="1599.59">
+  <object id="1549" name="ME Barad-dur" type="poi" x="1445.78" y="1599.59">
    <properties>
     <property name="displayName" value="Barad-dûr"/>
     <property name="spriteIndex" type="int" value="0"/>

@@ -15,7 +15,6 @@ import forge.Forge;
 import forge.adventure.data.OriginData;
 import forge.adventure.data.DifficultyData;
 import forge.adventure.player.AdventurePlayer;
-import forge.adventure.stage.WorldStage;
 import forge.adventure.util.Config;
 import forge.adventure.util.Controls;
 import forge.adventure.util.Current;

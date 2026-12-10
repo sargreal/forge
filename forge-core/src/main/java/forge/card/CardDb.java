@@ -129,10 +129,16 @@ public final class CardDb implements ICardDatabase, IDeckGenPool {
          * How "original" an edition is, used by the Original Art (Black Border) preferences, where a lower rank
          * always wins over the release date: Core and Expansion sets first, then any other regular product,
          * and promos and compilation sets (The List, Masters sets, MTGO promos, Secret Lair...) last.
-         * Other preferences do not rank editions: every edition gets <code>RANK_ORIGINAL</code>.
+         * Other preferences do not rank editions (every edition gets <code>RANK_ORIGINAL</code>), except that
+         * every Original Art preference ranks <code>Type=Other</code> sets last (fork: the backdated MEAR reprints).
          */
         public int getEditionRank(CardEdition ed) {
-            if (!blackBorderOnly || ed == null)
+            if (ed == null)
+                return RANK_ORIGINAL;
+            //Fork (Middle-earth): Original Art never prefers a Type=Other set (MEAR is backdated to 1993 on purpose)
+            if (!latestFirst && ed.getType() == Type.OTHER)
+                return RANK_COMPILATION;
+            if (!blackBorderOnly)
                 return RANK_ORIGINAL;
             Type type = ed.getType();
             if (type == Type.CORE || type == Type.EXPANSION)
@@ -1201,7 +1207,8 @@ public final class CardDb implements ICardDatabase, IDeckGenPool {
                 Collections.reverse(acceptedEditions);  // newest editions first
             // Black Border: original Core/Expansion releases first, promos and compilations last. The sort is
             // stable, so editions of the same rank stay in release-date order.
-            if (artPref.blackBorderOnly)
+            // Fork (Middle-earth): Original Art also ranks, so Type=Other sets (backdated MEAR) come last.
+            if (artPref.blackBorderOnly || !artPref.latestFirst)
                 acceptedEditions.sort(Comparator.comparingInt(artPref::getEditionRank));
         }
 

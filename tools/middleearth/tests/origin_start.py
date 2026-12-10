@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regression test: data-driven origins (config.json origins[], story engine run 1).
 
-1. New game with the hidden test origin "Test": starts in its POI (Forest Capital = Hobbiton), with
+1. New game with the hidden test origin "Test": starts in its POI (ME Hobbiton = Hobbiton), with
    its intro quest 9001 (fixture), its character/quest flags and its respawn POI.
 2. Quest 9001 stage 1 (QuestFlag, mapFlagValue 2) completes from two `advanceQuestFlag`s (console
    `flag advance`), stage 2 (CharacterFlag with a `condition` that already holds) on activation.
@@ -27,9 +27,9 @@ def run(g):
         g.close_dialog()
     s = g.state()
     check(s["player"].get("origin") == "Test", "origin is %r" % s["player"].get("origin"))
-    check(s["player"].get("respawnPOI") == "Forest Capital", "respawnPOI is %r" % s["player"].get("respawnPOI"))
+    check(s["player"].get("respawnPOI") == "ME Hobbiton", "respawnPOI is %r" % s["player"].get("respawnPOI"))
     poi = s["location"].get("poi") or {}
-    check(poi.get("name") == "Forest Capital", "start POI is %r" % poi)
+    check(poi.get("name") == "ME Hobbiton", "start POI is %r" % poi)
     check(flags(s, "characterFlags").get("test_origin") == 1, "character flags: %s" % flags(s, "characterFlags"))
     check(flags(s, "questFlags").get("test_origin_q") == 3, "quest flags: %s" % flags(s, "questFlags"))
     q = [x for x in s["quests"] if x["id"] == 9001]

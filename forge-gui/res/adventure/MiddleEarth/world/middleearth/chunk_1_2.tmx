@@ -2134,7 +2134,7 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_1_2.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="Forest Capital" type="poi" x="1466.85" y="1865.01">
+  <object id="1" name="ME Hobbiton" type="poi" x="1466.85" y="1865.01">
    <properties>
     <property name="displayName" value="Hobbiton"/>
     <property name="spriteIndex" type="int" value="0"/>

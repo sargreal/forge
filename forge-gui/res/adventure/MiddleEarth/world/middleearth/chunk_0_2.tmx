@@ -1825,14 +1825,14 @@
  <objectgroup id="2" name="POI">
   <object id="1" name="ME Forlindon Town" type="poi" x="685.351" y="1716.14">
    <properties>
-    <property name="displayName" value="Mithlond Quay"/>
+    <property name="displayName" value="Forlond"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
   <object id="2" name="ME Forlindon Town" type="poi" x="1268.27" y="437.162">
    <properties>
-    <property name="displayName" value="Elf-haven"/>
+    <property name="displayName" value="Harlond"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
