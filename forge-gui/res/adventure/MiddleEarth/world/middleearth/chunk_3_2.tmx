@@ -1972,7 +1972,7 @@
    </properties>
    <point/>
   </object>
-  <object id="2" name="ME Beorns Hall" type="poi" x="2283.2" y="1221.02">
+  <object id="2" name="ME Beorns Hall" type="poi" x="2156.52" y="1260.61">
    <properties>
     <property name="displayName" value="Beorn's Hall"/>
     <property name="spriteIndex" type="int" value="0"/>
@@ -2007,7 +2007,7 @@
    </properties>
    <point/>
   </object>
-  <object id="1955" name="ME Eagles Eyrie" type="poi" x="938.338" y="437.891">
+  <object id="1955" name="ME Eagles Eyrie" type="poi" x="1172.36" y="1266.27">
    <properties>
     <property name="displayName" value="Eagles' Eyrie"/>
     <property name="spriteIndex" type="int" value="0"/>

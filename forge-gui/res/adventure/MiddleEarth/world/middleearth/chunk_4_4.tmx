@@ -1975,16 +1975,9 @@
    </properties>
    <point/>
   </object>
-  <object id="1921" name="ME Henneth Annun" type="poi" x="1375.48" y="1855.48">
+  <object id="1921" name="ME Henneth Annun" type="poi" x="1248.8" y="1594.2">
    <properties>
     <property name="displayName" value="Henneth Annûn"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="1922" name="ME Gondor Town" type="poi" x="558.419" y="2268.04">
-   <properties>
-    <property name="displayName" value="Erech"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

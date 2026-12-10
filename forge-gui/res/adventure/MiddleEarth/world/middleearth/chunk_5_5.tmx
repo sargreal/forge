@@ -1564,13 +1564,6 @@
    </properties>
    <point/>
   </object>
-  <object id="3" name="ME Orc Camp Mordor" type="poi" x="153.903" y="112.221">
-   <properties>
-    <property name="displayName" value="Orc Camp"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
   <object id="4" name="ME Shadow Cave" type="poi" x="57.6903" y="392.239">
    <properties>
     <property name="displayName" value="Cave of Shadows"/>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1976">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1978">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
  <layer id="1" name="Biomes" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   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
+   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
   </data>
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
@@ -1997,16 +1997,9 @@
    </properties>
    <point/>
   </object>
-  <object id="3" name="ME Wilderland Town" type="poi" x="1007.15" y="1788.58">
+  <object id="1977" name="ME Iron Hills" type="poi" x="2352.65" y="1036.35">
    <properties>
-    <property name="displayName" value="Upper Vale"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="1975" name="ME Dwarf Ruin" type="poi" x="488" y="8">
-   <properties>
-    <property name="displayName" value="Ruined Dwarf-hold"/>
+    <property name="displayName" value="Iron Hills"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

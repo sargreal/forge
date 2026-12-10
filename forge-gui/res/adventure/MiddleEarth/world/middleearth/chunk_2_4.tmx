@@ -1767,13 +1767,6 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_2_4.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="ME Dunland Town" type="poi" x="1784.35" y="-240.511">
-   <properties>
-    <property name="displayName" value="Dunland Hold"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
   <object id="2" name="ME Dunlending Hold" type="poi" x="1978.76" y="67.1758">
    <properties>
     <property name="displayName" value="Dunlending Hold"/>

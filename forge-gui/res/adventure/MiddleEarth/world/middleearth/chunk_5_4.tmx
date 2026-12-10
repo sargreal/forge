@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1550">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1551">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
@@ -1579,6 +1579,13 @@
   <object id="1549" name="Black Castle" type="poi" x="1445.78" y="1599.59">
    <properties>
     <property name="displayName" value="Barad-dûr"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1550" name="ME Orc Camp Mordor" type="poi" x="145.875" y="1659.96">
+   <properties>
+    <property name="displayName" value="Orc Camp"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

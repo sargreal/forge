@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="574">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="575">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
  <layer id="1" name="Biomes" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJzt2k1uGkEARGGQouQEvv9VIy+QLIthfuiZV128xVskjgx0fWljy1+32+3rRfeVj3/3xyL73u4f1JqZLa60ldn9xtlaM7XVlbYyS3W11ZS2Mktztfeu0lVmSa401VOKq6OmtJVZkqujpnSVVdL3g7rqiDQ12hV9lpZhSled0aaWXO21RZ+j5bvac2fR52dzuLrf9t1X9PlZviu//vWU4uph6s9NUw0lufr5vDQ1bwk/Y1hyZXOWYkpXPSWZ0lVHaaZ+ulqLPruz9qCfw6jXQTt65mrtvXmjr4T/RyMeN/GuWnK19hquOK8r9nz3dY6w9O7jJpr67eqsTQhbS/vt+b9x1vN553xbXb06o1dncuXdtWRpz+Mf+bdL53HEyp7HpQ2NcrV0bilfI0d9zq13y/3Jn995bXvuNtrPUqM3fdfmqM93tqsr7t4t7zloP6muRm41euu1r21XnsnSc6H9zODqcVYJppZ2Jb+3ffZ1l/Yzk6tnOz77+5S96TOiDc3g6tUZ0s8lMV3Z6L73S72z6LOx91w9bNGOdNXRzw11ZaNN6crOMKUrG2lJV3amKV3ZWaZ0ZaM8Jd9Vuspq73apd5Wu5vAzmyldaUpXczdys3RTuprL0yx3la7mdEWb0VWXqRnuK39Xbk5XqbZ+//4qffatXbkjZezVc6DPvznqrrjyMZc+Tp99c9T9MfIOevY5tzwOffbNXe3qsflol2vOdNVva8+ddcTL1uhzby/1zjr7/Rh97u2lubrqPT597p8Q4WrpvfZV3zPSZ/4JUXcW+TMu+sw/IcIVHX3mnxC9sa46ozfWVWf0xrrqjN5YV33R++qqM3pfXXVG76urvuhtddUZva2u+qJ3paPPvzF604ToDRqjN02I3qAtes+U6B2aordMit6iKXrLpOgtmqK3TIreoil6y6ToLVqid0yL3qMlese06D1aondMi96jJXrHtOg9WqJ3TIveoyl6y6ToLVqid0yL3qMlese06D1aondMi96jIXrDxOhNGqI3TIzeZPbo/VKjd5k5ervk6G1mjt4uOXqbWaN3S4/eZ8bozWaI3mjG6M1miN5otui9ZoneaaborWaK3mqG6I1mjN4sPXqfWaN3S43eZfbo/RKjN2mI3jApeoum6C0TojdojN5UT53R22qqM3pfPXVG76ypzuit9dQZvbmeOqO311NntAE9dUZb0FVnI/b8u5KmPq+zLG1NU51Rnkb6os/Qjrk6y9IIX/T52TFXV5ra64s+O9vnirK01xZ9drbNFe1ojy/63Ox1tJkjvugzsy5Xj+gzs05X2sqP9qGtzmgb2uqMdqGpzmgbuuqMtqGrzmgbuuqMtqGrzmgb2uqMdqGrzmgX2uqMNqGtzmgPuuqM9qCtzmgLuuqMtqCrzmgLuuqMtqCrzmgLuuqMtqCrzmgLuuqMtqCrzmgLmuqM9qCrzmgPuuqM9qCrzmgPmuqMNqGpzmgXuuqMdqGpzmgbuuqMtqGpzv4DWVv2tA==
+   eJzt2k1uGkEARGGQouQCvv9ZIy+QLIthfuiZV128xVskjgx0fWljy1+32+3rRfeVj3/3xyL73u4f1JqZLa60ldn9xtlaM7XVlbYyS3W11ZS2Mktztfeu0lVmSa401VOKq6OmtJVZkqujpnSVVdL3g7rqiDQ12hV9lpZhSled0aaWXO21RZ+j5bvac2fR52dzuLrf9t1X9PlZviu//vWU4uph6s9NUw0lufr5vDQ1bwk/Y1hyZXOWYkpXPSWZ0lVHaaZ+ulqLPruz9qCfw6jXQTt65mrtvXmjr4T/RyMeN/GuWnK19hquOK8r9nz3dY6w9O7jJpr67eqsTQhbS/vt+b9x1vN553xbXb06o1dncuXdtWRpz+Mf+bdL53HEyp7HpQ2NcrV0bilfI0d9zq13y/3Jn995bXvuNtrPUqM3fdfmqM93tqsr7t4t7zloP6muRm41euu1r21XnsnSc6H9zODqcVYJppZ2Jb+3ffZ1l/Yzk6tnOz77+5S96TOiDc3g6tUZ0s8lMV3Z6L73S72z6LOx91w9bNGOdNXRzw11ZaNN6crOMKUrG2lJV3amKV3ZWaZ0ZaM8Jd9Vuspq73apd5Wu5vAzmyldaUpXczdys3RTuprL0yx3la7mdEWb0VWXqRnuK39Xbk5XqbZ+//4qffatXbkjZezVc6DPvznqrrjyMZc+Tp99c9T9MfIOevY5tzwOffbNXe3qsflol2vOdNVva8+ddcTL1uhzby/1zjr7/Rh97u2lubrqPT597p8Q4WrpvfZV3zPSZ/4JUXcW+TMu+sw/IcIVHX3mnxC9sa46ozfWVWf0xrrqjN5YV33R++qqM3pfXXVG76urvuhtddUZva2u+qJ3paPPvzF604ToDRqjN02I3qAtes+U6B2aordMit6iKXrLpOgtmqK3TIreoil6y6ToLVqid0yL3qMlese06D1aondMi96jJXrHtOg9WqJ3TIveoyl6y6ToLVqid0yL3qMlese06D1aondMi96jIXrDxOhNGqI3TIzeZPbo/VKjd5k5ervk6G1mjt4uOXqbWaN3S4/eZ8bozWaI3mjG6M1miN5otui9ZoneaaborWaK3mqG6I1mjN4sPXqfWaN3S43eZfbo/RKjN2mI3jApeoum6C0TojdojN5UT53R22qqM3pfPXVG76ypzuit9dQZvbmeOqO311NntAE9dUZb0FVnI/b8u5KmPq+zLG1NU51Rnkb6os/Qjrk6y9IIX/T52TFXV5ra64s+O9vnirK01xZ9drbNFe1ojy/63Ox1tJkjvugzsy5Xj+gzs05X2sqP9qGtzmgb2uqMdqGpzmgbuuqMtqGrzmgbuuqMtqGrzmgb2uqMdqGrzmgX2uqMNqGtzmgPuuqM9qCtzmgLuuqMtqCrzmgLuuqMtqCrzmgLuuqMtqCrzmgLuuqMtqCrzmgLmuqM9qCrzmgPuuqM9qCrzmgPmuqMNqGpzmgXuuqMdqGpzmgbuuqMtqGpzv4Dm0T1jg==
   </data>
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
@@ -594,6 +594,13 @@
   <object id="573" name="ME Easterling Camp" type="poi" x="2232.78" y="752.177">
    <properties>
     <property name="displayName" value="Easterling Camp"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="574" name="ME Wilderland Town" type="poi" x="1055.99" y="294.695">
+   <properties>
+    <property name="displayName" value="Upper Vale"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

@@ -5,7 +5,7 @@
  <tileset firstgid="58" source="clutter.tsx"/>
  <layer id="1" name="Biomes" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJzt1kGOgzAMQFGm07kF4v7H7KYLhAoNEGKTeYu3q1TL/o36GIbhAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAtTQlmoC/TQvQ85LdsplT03OR1tCldseZMU9r6X8a3ks/W6Epb/RuH8q5qNaWxvo1DeVdXNaWrfix7iu5KW/e11lKWrrR2PyVNbXUV0ZSucilt6JOofnSV25mmdMUVTWXsSlvHbh7d0R260tbx+0f3pKt9e27ZR437R/Wkq3o3K71ri3t+m7nV90X3U6uxvb/bHm+ZSXQzZ7ty45yimznTV/TuWPd7wf1bdBW9N/rpakqwL8q70tZ9PWeiZ7lzV9H7ivL3pis91Wpp7rkhel5d5fSpozVbfe3p7ao+dZWjn5+ZFn1d/e5l76rV+157r1t32+pkb1d72zr7vu3tKltbrf5H1Nxx6d2+ddVDWy+XkZwV
+   eJzt1kGOgzAMQFGm6twCcYfe/3Kz6QKhQgOE2GTe4u0q1bJ/oz6GYXgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcEtTghnoy7QQPQ/5LZspFT03eR1tSlesOdOUtv6X8a3kszW60lb/xqG8q1pNaaxv41De1VVN6aofy56iu9LWfa21lKUrrd1PSVNbXUU0patcShv6JKofXeV2pildcUVTGbvS1rGbR3d0h660dfz+0T3pat+eW/ZR4/5RPemq3s1K79rint9mbvV90f3Uamzv77bHW2YS3czZrtw4p+hmzvQVvTvWvS64f4uuovdGP11NCfZFeVfauq/nTPQsd+4qel9Rft90padaLc09N0TPq6ucPnW0ZquvPb1d1aeucvTzM9Oir6vfvexdtXrfa+91625bneztam9bZ9+3vV1la6vV/4iaOy6927euemjrD70KnyM=
   </data>
  </layer>
  <layer id="3" name="Roads" width="150" height="150">

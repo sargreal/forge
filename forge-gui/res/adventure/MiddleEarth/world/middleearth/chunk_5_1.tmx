@@ -1973,19 +1973,5 @@
    </properties>
    <point/>
   </object>
-  <object id="2" name="ME Iron Hills" type="poi" x="949" y="1894">
-   <properties>
-    <property name="displayName" value="Iron Hills"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="3" name="ME Iron Mine" type="poi" x="1324" y="1752">
-   <properties>
-    <property name="displayName" value="Deep Mine"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
  </objectgroup>
 </map>

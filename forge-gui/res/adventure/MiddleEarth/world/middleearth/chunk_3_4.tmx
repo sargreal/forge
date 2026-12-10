@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1948">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1949">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
@@ -1980,7 +1980,7 @@
    </properties>
    <point/>
   </object>
-  <object id="5" name="ME Rohan Town" type="poi" x="949.905" y="567.916">
+  <object id="5" name="ME Rohan Town" type="poi" x="356.505" y="1025.08">
    <properties>
     <property name="displayName" value="Westfold Steading"/>
     <property name="spriteIndex" type="int" value="0"/>
@@ -1997,6 +1997,13 @@
   <object id="1947" name="ME Isengard" type="poi" x="34.9578" y="51.4086">
    <properties>
     <property name="displayName" value="Isengard"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1948" name="ME Gondor Town" type="poi" x="481.381" y="1680.29">
+   <properties>
+    <property name="displayName" value="Erech"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

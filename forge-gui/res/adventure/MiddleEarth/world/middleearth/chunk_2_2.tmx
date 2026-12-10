@@ -2299,7 +2299,7 @@
    </properties>
    <point/>
   </object>
-  <object id="2267" name="ME North Downs Camp" type="poi" x="1356.54" y="1133.06">
+  <object id="2267" name="ME North Downs Camp" type="poi" x="578.351" y="687.782">
    <properties>
     <property name="displayName" value="Ranger Camp"/>
     <property name="spriteIndex" type="int" value="0"/>

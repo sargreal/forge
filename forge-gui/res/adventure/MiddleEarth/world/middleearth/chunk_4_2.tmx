@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1881">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1882">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
@@ -1937,6 +1937,13 @@
   <object id="1880" name="ME Spider Nest" type="poi" x="1376.23" y="1876.68">
    <properties>
     <property name="displayName" value="Spider Nest"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1881" name="ME Woodmen Town" type="poi" x="183.486" y="1494.1">
+   <properties>
+    <property name="displayName" value="Woodmen-town"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
