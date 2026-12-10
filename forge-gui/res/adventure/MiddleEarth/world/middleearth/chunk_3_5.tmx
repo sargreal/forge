@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
+   eJzt3MsJwzAQQEG1pf4byz0ErAS9+MNMAzbosdqTxriHefYP8Ei6oqArCnNoi4a2qGiLyhz6oqMtKtqipC8quqJgn6egKwpzaIuWriiYWVR0RUFXFHRFwY5FRVcUzCwquqJgZlHRFQVdUdAVBTsWFV1R0BUFXVHQFbvZ2yloit3MKgqaYjezit00RUFTFHRFQVcU7FdUtEVFW1S8X0RJX5T0Ren9jT9v/lHTGDVtUTm6M3e2t/qtf/0P59pxpnWf3NvReZ4xY7T1LFe6o3bMUncvn3x7/pph1UoneuIX7jQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAODqXquiKPk=
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1854,7 +1854,7 @@
    </properties>
    <point/>
   </object>
-  <object id="6" name="ME Sea Cave" type="poi" x="230.389" y="458.705">
+  <object id="6" name="ME Sea Cave" type="poi" x="30.5068" y="1023.08">
    <properties>
     <property name="displayName" value="Sea Cave"/>
     <property name="spriteIndex" type="int" value="0"/>

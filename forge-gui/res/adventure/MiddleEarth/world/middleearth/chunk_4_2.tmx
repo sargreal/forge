@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1882">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1883">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
  <layer id="1" name="Biomes" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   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
+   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
   </data>
  </layer>
- <layer id="3" name="Roads" width="150" height="150" visible="0">
+ <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJzt18ENgDAMBEG3lf4bowF+xDmLzDRwSF6BqAIAAAAAAAAAAAAAAAAAAAAAAAAAAODNunyfHum7pvfpkb5rep8e6bum9+mRvmt6n/1W5e864RnYZ9Wcm054BvbQFR1WzWkrvU+PdF+6+rdUX7q6w+m+JnyLOedkX7q6z4m+dHWvzr50Rfr/kX/TF520RRfvLjppCwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL57AB87Dno=
+   eJzt3EtqwzAYhdFsq/vfWAceGDf1U7pK0H8OdFrwzVfFCaavFwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwLGfhz/M7enr3dKItub1XxdXz5UeXTi/5nLntRz1PqYtUtyHMZK+SNEVCc4sUtxzkeS+njRtkaItUrRFkr5ISbWlV3q35Rxc2GDR4/sITa3ssNX6jBkLW+y7+3wQK3vsa3mesTK7XHPUkQ3f2aMPba1s0Zf3xkXla0+r2lfFa/6ESn1Vuc5vUmHz2a/vW9mdhApnFp9R6X6L8bRFirZI0RUJVc+sUf8jpjJbrnTWj/326auN7c7Z6Bm7nbPRM+4tztmmjc9L++zRl8627JFhzy2d9XX0PWPlbatff1L1bf195dhVXyk2XeirP/deK/eiOXf2rLB/hWsc6ezz5N+dK+x+dxPoSV8kOcNI8j7JCDojzX0/I+iLJH2R5D2SEfRFkr5I0RZJ+iJFW6RoixRtkaItUrRFirZI0RYp2iJFW6RoiyR9kaItUrRFimdRSfK8M2n6ImlUX1f/n4rW59L7tW35ffqa193zJXHmOMsYRWOkaYukX+2xW0s=
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1899,7 +1899,7 @@
    </properties>
    <point/>
   </object>
-  <object id="2" name="ME Spider Cave" type="poi" x="947.67" y="1505.2">
+  <object id="2" name="ME Spider Cave" type="poi" x="1027.04" y="1502.26">
    <properties>
     <property name="displayName" value="Spider Hollow"/>
     <property name="spriteIndex" type="int" value="0"/>
@@ -1934,16 +1934,23 @@
    </properties>
    <point/>
   </object>
-  <object id="1880" name="ME Spider Nest" type="poi" x="1376.23" y="1876.68">
+  <object id="1880" name="ME Spider Nest" type="poi" x="1385.05" y="1665.04">
    <properties>
     <property name="displayName" value="Spider Nest"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
   </object>
-  <object id="1881" name="ME Woodmen Town" type="poi" x="183.486" y="1494.1">
+  <object id="1881" name="ME Woodmen Town" type="poi" x="536.22" y="2131.96">
    <properties>
     <property name="displayName" value="Woodmen-town"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1882" name="ME Wilderland Town" type="poi" x="196.943" y="1446.21">
+   <properties>
+    <property name="displayName" value="Rhosgobel"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
+   eJzt2EFS4zAUQMFci/tfjM1sgEkqxnqyLLqrsmBjx9LLR8njAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMBRH/9eMJKuKGiKgnlFRVcUzCwquqKgKwr+F1LRFhVdUTCzqOiKgplFRVtUtEVFW1R0RUFXFHRFQVcUnN2p6IqCmUVFVxTMLCq6oqArCrqi4IxFRVtUtEVFVxTMLCraoqItKrqioCsKumI05ysKmmI0s4qCpijoioKu/paPE6+j9+Ge3t33M308u8arazmz72PkrDlzz8dDU4xVd8zfpS1K+qKkLSq7z66Z35X4adf1/l9LOz7nynZu6/vfVz9n9Zv3qnZ6lleuesajvezU2A7P8MpVz3f2vjvsydE1uNPnaub7u9O6zPDuWjw7F696Tpj1XlZ77hUUZ8pVWpvZFF/N2vfZndX3MKPeM3t9yn0Zfd1V5u8drfBdfMS+jdhzDY2z2tqdOdPNvC+vrbiW786xEb8VmU2Nu6zn9/3/bQtamuNu63u0C2em69x1rZ+1oqM13H39zaR12QsKPudUdEXBzKKiKwpmFhVtUdEWFV1R0BUFXVHQFQVdUdAVBV1R0BUFXV3jE3uTS3w=
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -2278,7 +2278,7 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_2_2.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="2" name="ME Eriador Town" type="poi" x="525" y="1292">
+  <object id="2" name="ME Eriador Town" type="poi" x="2226.94" y="1885.77">
    <properties>
     <property name="displayName" value="Last Bridge"/>
     <property name="spriteIndex" type="int" value="0"/>

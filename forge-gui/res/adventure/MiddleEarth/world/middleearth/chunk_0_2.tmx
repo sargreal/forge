@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
+   eJzt0rENADAIwDDe4v/HWDp1LDBUsqV8kAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4Dd5gq68ggmeYounAAAAAAAAAAAAAAAAAAB4UdqwAjs=
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1823,16 +1823,9 @@
   <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_0_2.png" width="2400" height="2400"/>
  </imagelayer>
  <objectgroup id="2" name="POI">
-  <object id="1" name="ME Forlindon Town" type="poi" x="685.351" y="1716.14">
+  <object id="1" name="ME Forlindon Town" type="poi" x="1365.48" y="1895.12">
    <properties>
     <property name="displayName" value="Forlond"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="2" name="ME Forlindon Town" type="poi" x="1268.27" y="437.162">
-   <properties>
-    <property name="displayName" value="Harlond"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

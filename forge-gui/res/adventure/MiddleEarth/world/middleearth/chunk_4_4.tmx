@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
+   eJzt3d1u2zAQRGG/lt//xQpdBEgdWxJljniWPB9Q9M4Zcacr5cfp4yFJkiRJkiRJ0hqeowNoSvZKCc+H3VLG82G/lGOvlODOUordUoq9UoK9Um/eB5Vgp5TgvlKKvVKCO0sp9koJ7iyl+P1oJdktpdgtpdgtpdgrJdgrJdgr9ebzlRLslHpzVynBTinBXinBXinBXinB53al2CuluLeUYreUYreUYq+U4M5Sir1Sb+4rJdgpJdgr9eY9UD+ejX+OXktru/J++KOe2as1teyeK69nr9aTnru9Wsudu8RerePOWbuz5jfqmcdezWvk3rBX8yF8Xjb646sv0jwpOXQdYUe9ouVRG/r86Pn0P+KO+qRKTtWbk93iqzqjiplXUbVTm8rZZ+dclGCv1Jv3ESXYKSXYK/XmPVAJdkq9uauUYKfUm7tKCXZKvbmrlGCnlGCv1JudUoK9UoK9UoK9UgKtV5Xe/6PPaPOzU3OgzdDfyzcH6tyev/62X/VQ5/Xu99RSs+ov6qze5XJ31UGd0V5/7BcfeTZn/m8AO8ZEnkdLNrvFQp5Fa1fsFgd9Fq3ZvC9ykGdAzqZ95NmRs2kfeXbkbNpHnh05m/aRn3OpuXQOdX7kzusYeXbkbNpH3gvUXDqHOj9qLp1D3VnETGpDmyG162pDmyMpi75DmiUpi75DmiUpi75DmiUpi75DmiXteU/X0eZIy6NraHOk5dE1tDlezfPuPfn+nPI4xDNPZGrp11FHiWdGQzyj1OzO9OXMx7Zjx6jnQs31yl32F/kcqLmOtOzEWbtIvp4Zz/uT2TpGvwZ6voQZ+kXPTs+XVLlbFXJXyJhSdXdVyFshY1q15y8z1lOhX/R8G3q+UeizI2fb0PONRD4bcrYNPd9I5LMhZ9vQ841EPpsK92lyvpHo52K+eir8e6Pn21TIeKcK52FGttevWVXYVRtyxhV/zuRV1WumZqxyfmmfulThfGj5KpzZHY72E32Hj85BPZeRvjkHynPDqDnao/eSZ3Jn10bM1T69N+Jczn5+tJer9448ei3CPq6EfC6t3TnTgdZ+2KN2s51T8lpmO6uUGc9ptuupZsZObWa8pgpmfkaY9brIZu7Tj5mvjWj2Pv1Y4RoJVthRv61ynSOs/HWW1a73Tiuf7QzX/g8iCH1c
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1968,13 +1968,6 @@
    </properties>
    <point/>
   </object>
-  <object id="1920" name="ME Gollums Cave" type="poi" x="944.797" y="197.068">
-   <properties>
-    <property name="displayName" value="Gollum's Cave"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
   <object id="1921" name="ME Henneth Annun" type="poi" x="1248.8" y="1594.2">
    <properties>
     <property name="displayName" value="Henneth Annûn"/>
@@ -1996,7 +1989,7 @@
    </properties>
    <point/>
   </object>
-  <object id="1926" name="ME Emyn Muil Cave" type="poi" x="514.956" y="314.275">
+  <object id="1926" name="ME Emyn Muil Cave" type="poi" x="609.018" y="314.275">
    <properties>
     <property name="displayName" value="Emyn Muil"/>
     <property name="spriteIndex" type="int" value="0"/>

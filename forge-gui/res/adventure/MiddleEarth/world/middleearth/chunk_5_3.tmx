@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
+   eJzt17sNgDAQBcFry/03RkLEJ2OdMCO5g9U7eeZunQ++tkZfdNZojN61M61R0Bg1fVHSFhXbRUlflJ7+kVqjoDN2eNs07VHTFyUbRs29ZBetsYu+KNkyatoCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA+LcDYb0SQw==
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -594,13 +594,6 @@
   <object id="573" name="ME Easterling Camp" type="poi" x="2232.78" y="752.177">
    <properties>
     <property name="displayName" value="Easterling Camp"/>
-    <property name="spriteIndex" type="int" value="0"/>
-   </properties>
-   <point/>
-  </object>
-  <object id="574" name="ME Wilderland Town" type="poi" x="1055.99" y="294.695">
-   <properties>
-    <property name="displayName" value="Rhosgobel"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>

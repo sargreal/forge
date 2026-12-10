@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
+   eJzt2lFugzAQBUCuxf0vVlWoapom2A67YOMZCTU/aczzCzjAsgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcKX16gFwS+uiW+RYF/0ij26RRbfIoltk0S2y6BUZHLPIoldk0Cuy6BYZrLPIoltk0S2y6BZZdIssukUW3SKLbpFFr8iiW2To5Xy4vtkY1/r0+tPtk8/de7+ejS1i7mr/R1QP6V/0PEUf10qfQX9Gnxfnyf7cbS706zozfL+zz8F3VpuZjH/NvO+1nrOp7Y9c9WvPkd/pbPTrv9Y85Pde6dg+W26tvWKfteimdn9nyyXKzL0q7fOMuUSZObea+3G0830sX7uijdw2rlPFkdtfz3nIpp1OvTbzb+OjZFYmn3r6VE9OZY7r7WT1mnXCMb1ndva86lKM3vM7a471KdYIOWaOUZ9yjJBnxhh1Kc8ouUaPU6dyjZRtxFj16RwjZdzSCc/cXWu07EvPYoywD3f3Lv+e52Z9+NvzOGd2xbOje+en1o0+1cxN1BzqwzyOroFb3ss8jsx3qV/6NK/o85tzHd8i51+n+GE9TobM9RXzqr1+Zf1Ei5p7ItBq7x4OfOrVvTY4wnqJKLpENF0CAAAAAAAAAACAfnwB/KFS1Q==
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1583,7 +1583,7 @@
    </properties>
    <point/>
   </object>
-  <object id="1550" name="ME Orc Camp Mordor" type="poi" x="145.875" y="1659.96">
+  <object id="1550" name="ME Orc Camp Mordor" type="poi" x="118.309" y="1715.09">
    <properties>
     <property name="displayName" value="Orc Camp"/>
     <property name="spriteIndex" type="int" value="0"/>

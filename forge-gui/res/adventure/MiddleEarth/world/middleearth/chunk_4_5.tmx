@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
+   eJzt3FtuFDEURdGeVs1/YqgU+IkI5OFju3zWkvqbvrd320mBeL32c/1+tWqePaW9qVv7/KNpyg5Gs883djCWfb6xh7Hs05md0L5PTWU071RTGa17vV69s6e17rV17lkad6uprMb9Ns48W9t+NZXXtuO2eVdo23HbvKs07VhTc7Ts2bOpvOvVteeWOVdpaumPtnlXaNuvpvLadtw27ypNO9bUPE17bpp1taZdN826Wsuu3YFztey6Zc5dNOzbWTVXy74bZtxJy75b5txBy1l1a5lzB027bpp1pbazqmXWldr23DTrKm1N3drmna2xqVvjzDO17rd17hmad9s8e1Lr/Xdrnj2tea/Nsye1f1+bZ09q3mv7dyqpea/Ns6e17tZZldW4W03lNe63cebZ2nbsrJqjbcdt867Stue2eVdp2rM7cJ6mPTfNOtv772zTrptmneX9/7P3t9fpGmac5V/dNHXVMGPKV8+htq6Yp6GpW8OMuzm9rdPn29nJuz91rqc4sa0TZ3qi0z6D0+Z5spO+46fMcZLPPEvd+fnqbu+H79vps9zlfTDGLm3t8B4Ya4e2Vv/5ZKz8mUtT51vRlq56zPysddVj5r2oqz4znoXpio/8pC9d8T/fOcN0xVd85q7c4dkZz7b731HyfJoiRVck6IoEXZGgKxJ0RYKuSNAVCboiQVck6IoEXZGgKxJ0RYKuSNAVCf4NFim6IsGZRYq2SNEWKdoiRVuk6IoUbZHgPiRFW6RoixRdkaArUrRFgq5I0BUJuiLB8wZSdEWCrhjNPUiCpkjQFaO5A0nQFKM5q0jQFKM5q0jQFAm6YjR3IAmaIkFXJOiKBF2RoCsS/D5Iiq5IcGaRoisSnFmkaIsUbZGiLVK0Rcr10hc5+iLp+uAFo+mLJH2RpC+S9EWSvkjSFQnOLFK0RYq2SNEVCc4sUp7e1S/bI1lK
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -2010,7 +2010,7 @@
    </properties>
    <point/>
   </object>
-  <object id="1983" name="ME Haradrim Camp" type="poi" x="354.639" y="2020.62">
+  <object id="1983" name="ME Haradrim Camp" type="poi" x="1145.35" y="1997.1">
    <properties>
     <property name="displayName" value="Haradrim Camp"/>
     <property name="spriteIndex" type="int" value="0"/>

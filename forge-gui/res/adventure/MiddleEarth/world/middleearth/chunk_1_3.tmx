@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1933">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1934">
  <tileset firstgid="1" source="biomes.tsx"/>
  <tileset firstgid="57" source="roads.tsx"/>
  <tileset firstgid="58" source="clutter.tsx"/>
@@ -10,7 +10,7 @@
  </layer>
  <layer id="3" name="Roads" width="150" height="150">
   <data encoding="base64" compression="zlib">
-   eJzt0qENAAAIBLFfi/0Xw2JwBNUmt8ElsKsRXPEVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPClAbheAVc=
+   eJzt2MEJgDAQAMFrK/035l9Q8bERZKaCPJZLcjO8sb4+AL+0Rls0tEVljb7o6IvSGo3ROjemNSr6oqQvStqioi1K2qLgzUVJW1S0RcW9SOlqb683CvqidDfPdEdFY9Q0Rk1bVMwuStqiYnZRsqdgB31R0hclfVHSFhWzi5I/JDtoCwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB4cgDxnxdi
   </data>
  </layer>
  <objectgroup id="4" name="Clutter">
@@ -1957,6 +1957,13 @@
   <object id="1932" name="ME Ruffian Camp" type="poi" x="1919.73" y="367.285">
    <properties>
     <property name="displayName" value="Ruffian Camp"/>
+    <property name="spriteIndex" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1933" name="ME Minhiriath Town" type="poi" x="1537.33" y="2139.92">
+   <properties>
+    <property name="displayName" value="Eryn Vorn Lodge"/>
     <property name="spriteIndex" type="int" value="0"/>
    </properties>
    <point/>
