@@ -18,6 +18,7 @@
 | S10 | **First origins:** Hobbit of the Shire (Free) and Dunlending (Shadow). | 2026-11-15 |
 | S11 | **Card rewards stay as they are** (by enemy, not by allegiance): a Hobbit enemy doesn't drop orcs. | 2026-11-15 |
 | S13 | **Act I origins are picked by folk** (user, 2026-12-11): the character creation shows **Folk** (Hobbit, Man, Dunlending, Elf, Dwarf, Wizard), never "race". A Dunlending is a Man with a different background, so it is its own folk entry that reuses the Man sprites. Suggested starter colours: Hobbit G/W, Dunlending R/B; the origin itself does not depend on the colour. | 2026-12-11 |
+| S14 | **The Hobbit origin stays at the margin** (user, 2026-12-11): act I is mostly simple Shire quests around Frodo's departure (his farewell, the riders' questions, the Horn of Buckland); the player never plays Frodo. The Dunlending act I is secret work only (persuading, spying, errands); Saruman's open war starts in act II. | 2026-12-11 |
 | S12 | **The Ring endgame** is a final confrontation, possibly a **boss duel against Sauron himself**. Several dark endings, depending on the outcome and on corruption (see "Ring endgame" below). | 2026-11-15 |
 
 ## Pillars
@@ -133,7 +134,7 @@ Act I runs from about 22 September to 25 October 3018. Both origins are 4 story 
 
 ### Hobbit of the Shire (Free): "Fear! Fire! Foes!" (v0.6, replaces "A Message for Rivendell")
 
-> User review 2026-12-11: the v0.5 arc was Frodo's own journey with a stranger trailing behind him, and nothing made a lone hobbit leave the Shire. v0.6 keeps the player **in the Shire for most of act I**, close to Frodo's departure but never in his place. ❓ Waiting for the user's pick between this and "play Frodo's story" (the latter would clash with pillar 1 and the Ring branches of S9, which need Frodo as a separate figure).
+> User review 2026-12-11: the v0.5 arc was Frodo's own journey with a stranger trailing behind him, and nothing made a lone hobbit leave the Shire. v0.6 keeps the player **in the Shire for most of act I**, close to Frodo's departure but never in his place. Decided by the user (S14): the player is a hobbit at the margin, not Frodo.
 >
 > Canon note: Bilbo's farewell party was on 22 Sep **3001**, 17 years before act I. The canon party that falls into act I is **Frodo's own farewell party at Bag End, 22 Sep 3018** (his 50th birthday, after he sold Bag End to the Sackville-Bagginses).
 
