@@ -2,10 +2,10 @@
 """Regression test: Act I story start (STORY.md "Act I in detail").
 
 1. Hobbit of the Shire: a Hobbit starts in Hobbiton with quest 101, allegiance 1, origin 1, act 1.
-2. The Black Rider (quest 101, Hunt): losing is an escape (onDefeat noPenalty: no life or gold lost, a dialog),
+2. Quest 101: beating Ted Sandyman (Hunt) and coming back to Hobbiton completes it and issues quest 102.
+3. The Black Rider (quest 102, Hunt): losing is an escape (onDefeat noPenalty: no life or gold lost, a dialog),
    the stage stays active and the rider comes back (fork fix in AdventureQuestController.updateQuestsLose);
    winning completes the stage.
-3. Entering a Shire town completes quest 101 and issues quest 102.
 4. Dunlending: a Dunlending starts in Dunland Town with quest 111, allegiance 2, origin 2, act 1.
 
 Usage: tools/middleearth/tests/act1_story.py [--keep]  (own game unless one answers; DISPLAY_NUM)
@@ -51,7 +51,16 @@ def duel_hunt_target(g, name, timeout=90):
     while time.time() < t_end:
         s = g.state(radius=3000)
         if s["scene"] == "DuelScene":
-            return _start_duel(g, 90)
+            d = _start_duel(g, 90)
+            if name in [p["name"] for p in d["players"]]:
+                return d
+            step("a wandering enemy got there first: conceding")  # its loss penalty is refunded below
+            g.duel("concede")
+            leave_duel(g, 120)
+            close_dialogs(g)
+            g.console("heal full")
+            g.console("give gold 200")
+            continue
         if s["location"].get("where") != "overworld":  # walked into a POI on the way
             close_dialogs(g)
             g.console("leave")
@@ -60,8 +69,9 @@ def duel_hunt_target(g, name, timeout=90):
         es = [o for o in s.get("objects", []) if o["type"] == "enemy"]
         target = [o for o in es if o.get("enemy") == name]
         others = [o for o in es if o.get("enemy") != name]
-        if others:
-            g.console("remove enemy nearest") if len(others) == len(es) else None
+        if others and not target:
+            g.console("remove enemy all")  # quest sprites come back by themselves, wanderers do not
+        g.console("hide 30")
         if not target:  # quest sprites only spawn while the player moves
             p = s["location"]["pos"]["px"]
             try:
@@ -81,6 +91,26 @@ def duel_hunt_target(g, name, timeout=90):
     raise Fail("no duel with the hunt target %s" % name)
 
 
+def win_hunt(g, name, attempts=3):
+    """Duels the hunt target until a win (autoplay decides the duel; a loss is retried). Clears the dialogs after."""
+    for attempt in range(attempts):
+        duel_hunt_target(g, name)
+        t_end = time.time() + 600
+        while time.time() < t_end and g.state()["scene"] == "DuelScene" and not (g.state().get("duel") or {}).get("gameOver"):
+            time.sleep(3)
+        s = leave_duel(g, 120)
+        lost = s["player"]["gold"] < 0 or "ditch" in (g.dialog() or {}).get("text", "")
+        try:
+            g.accept_reward()
+        except Exception:
+            pass
+        close_dialogs(g)
+        if not lost:
+            return
+        step("lost to %s (attempt %d), retrying" % (name, attempt + 1))
+    raise Fail("could not beat %s" % name)
+
+
 def run(g):
     step("new game: Hobbit")
     g.new_game(plane="MiddleEarth", name="Tester", race="Hobbit", difficulty="Normal", colors="G", mode="Constructed")
@@ -93,10 +123,20 @@ def run(g):
     q = quest(s, 101)
     check(q and q["stages"][0]["status"] == "ACTIVE", "quest 101 not active: %s" % s["quests"])
     d = g.dialog()
-    check(d and "Gaffer" in d.get("text", ""), "quest 101 prologue not shown: %s" % d)
+    check(d and "Green Dragon" in d.get("text", ""), "quest 101 prologue not shown: %s" % d)
     close_dialogs(g)
-    poi = s["location"]["poi"]
     step("in Hobbiton with quest 101")
+
+    to_overworld(g, 4100, 12300)
+    g.console("give life 200")
+    win_hunt(g, "Ted Sandyman")
+    check(quest(g.state(), 101)["stages"][0]["status"] == "COMPLETE", "beating Ted should complete stage 1")
+    g.console("teleport to poi 'ME Hobbiton'")
+    time.sleep(4)
+    close_dialogs(g)
+    s = g.state()
+    check(quest(s, 101) is None and quest(s, 102) is not None, "quest 101 -> 102: %s" % [x["id"] for x in s["quests"]])
+    step("Ted beaten, back at Bag End: quest 101 done, quest 102 issued")
 
     to_overworld(g, 4100, 12300)
     hp = g.state()["player"]
@@ -108,41 +148,13 @@ def run(g):
     d = g.dialog()
     check(d and "ditch" in d.get("text", ""), "escape dialog missing: %s" % d)
     close_dialogs(g)
-    check(quest(g.state(), 101)["stages"][0]["status"] == "ACTIVE", "stage 1 must stay active after the escape")
+    check(quest(g.state(), 102)["stages"][0]["status"] == "ACTIVE", "stage 1 must stay active after the escape")
     step("lost to the rider: no penalty, escape dialog, stage still active")
 
-    g.console("give life 200")
-    for attempt in range(3):  # autoplay decides the duel, so a loss (another escape) is retried
-        duel_hunt_target(g, RIDER)  # it must come back after every loss
-        t_end = time.time() + 600
-        while time.time() < t_end and g.state()["scene"] == "DuelScene" and not (g.state().get("duel") or {}).get("gameOver"):
-            time.sleep(3)
-        s = leave_duel(g, 120)
-        escaped = "ditch" in (g.dialog() or {}).get("text", "")
-        try:
-            g.accept_reward()
-        except Exception:
-            pass
-        close_dialogs(g)
-        if not escaped:
-            break
-        step("lost again (attempt %d), the rider must come back" % (attempt + 1))
-    q = quest(g.state(), 101)
+    win_hunt(g, RIDER)  # it must come back after every loss
+    q = quest(g.state(), 102)
     check(q and q["stages"][0]["status"] == "COMPLETE", "beating the rider should complete stage 1: %s" % q)
     step("the rider came back; beating it completed stage 1")
-
-    s = g.state(radius=4000)  # stage 2 targets the Shire town nearest to where stage 1 ended
-    towns = sorted((o for o in s.get("objects", []) if o["type"] == "poi" and o.get("name") == "ME Shire Town"),
-                   key=lambda o: o["dist"])
-    check(towns, "no Shire town nearby")
-    g.teleport(towns[0]["x"], towns[0]["y"] - 20, unit="px")
-    g.walk(towns[0]["x"], towns[0]["y"], unit="px", timeout_ms=5000)
-    time.sleep(3)
-    close_dialogs(g)
-    s = g.state()
-    check(quest(s, 101) is None, "quest 101 should be complete: %s" % s["quests"])
-    check(quest(s, 102) is not None, "quest 102 not issued: %s" % [x["id"] for x in s["quests"]])
-    step("Shire town reached: quest 101 done, quest 102 issued")
 
     step("new game: Dunlending")
     g.new_game(plane="MiddleEarth", name="Tester", race="Dunlending", difficulty="Normal", colors="R", mode="Constructed")
