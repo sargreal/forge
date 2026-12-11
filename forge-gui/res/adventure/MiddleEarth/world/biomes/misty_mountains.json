@@ -30,7 +30,7 @@
 	"Gravel"
 ],
 "enemies": ["Misty Mountains Goblin", "Snaga", "Warg Rider", "Stone Troll", "Cave Troll", "Great Eagle"],
-"pointsOfInterest": ["ME Goblin-town"],
+"pointsOfInterest": ["ME Goblin-town", "ME Gollums Cave"],
 "structures": [
 	{
 		"N": 2,
