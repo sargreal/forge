@@ -17,6 +17,7 @@
 | S9 | **The One Ring is a late-game quest reward**, never a shop item. Two paths: (a) a deeply corrupted Free player takes it from Frodo, as Saruman tried; (b) a Shadow player tracks Frodo down and takes it by force. Very late game only. **Once you hold it, Sauron hunts you**: the endgame becomes survival and pursuit. These are deliberate, non-canon branches that a player only enters through their own choices. | 2026-11-15 |
 | S10 | **First origins:** Hobbit of the Shire (Free) and Dunlending (Shadow). | 2026-11-15 |
 | S11 | **Card rewards stay as they are** (by enemy, not by allegiance): a Hobbit enemy doesn't drop orcs. | 2026-11-15 |
+| S13 | **Act I origins are picked by folk** (user, 2026-12-11): the character creation shows **Folk** (Hobbit, Man, Dunlending, Elf, Dwarf, Wizard), never "race". A Dunlending is a Man with a different background, so it is its own folk entry that reuses the Man sprites. Suggested starter colours: Hobbit G/W, Dunlending R/B; the origin itself does not depend on the colour. | 2026-12-11 |
 | S12 | **The Ring endgame** is a final confrontation, possibly a **boss duel against Sauron himself**. Several dark endings, depending on the outcome and on corruption (see "Ring endgame" below). | 2026-11-15 |
 
 ## Pillars
@@ -51,7 +52,7 @@ The rules: at most about one cameo per act and region; only at the canonical pla
 
 ## Allegiance and origins (S3, converging origins)
 
-A start origin is picked by **race plus starter colour**, and it sets the start region and the first quest arc (2–4 quests). Each origin converges on the act I hub of its allegiance.
+A start origin is picked by **folk** (S13; the engine field is still called `races`), and it sets the start region and the first quest arc (2–4 quests). Each origin converges on the act I hub of its allegiance.
 
 | Origin | Allegiance | Start | Converges at |
 | --- | --- | --- | --- |
@@ -119,7 +120,7 @@ Built on LTR's own mechanic, **"the Ring tempts you"**.
 
 ## Act I in detail: the first two origins (draft, Phase 3)
 
-> Draft for review. Open questions for the user are marked ❓. Nothing here is implemented yet.
+> Draft for review. Open questions for the user are marked ❓. **Implemented as a playable scaffold** (folk, origins, story enemies, quests 101–104 and 111–114 with first-draft texts, `tests/act1_story.py`); the texts wait for the user's review of the premises.
 
 Act I runs from about 22 September to 25 October 3018. Both origins are 4 story quests long (about 1–2 hours of play each, side quests not counted). Each arc ends with the act's main milestone, which sets the quest flag `act` to 2.
 
@@ -132,18 +133,18 @@ Act I runs from about 22 September to 25 October 3018. Both origins are 4 story 
 
 ### Hobbit of the Shire (Free): "A Message for Rivendell"
 
-Start: `ME Hobbiton`, race Hobbit (❓ colours). The player is a young hobbit with a reputation for wandering, the kind of hobbit the Shire mutters about.
+Start: `ME Hobbiton`, folk Hobbit (suggested colours G/W). The player is a young hobbit with a reputation for wandering, the kind of hobbit the Shire mutters about.
 
 | # | Quest | Where | What happens | Duels | Choice / flags |
 | --- | --- | --- | --- | --- | --- |
 | 101 | **Strange Folk Asking Questions** | Hobbiton → Shire Town | 22–23 Sep: a black-cloaked rider asks the Gaffer about "Baggins". The Shirriffs laugh it off. The player goes to warn the hobbits east of the Water. On the road a rider sniffs at the hedges (escape duel). | `Black Rider` (escape, `noPenalty`); a `Hobbit Troublemaker` for practice | — |
 | 102 | **The Ferry and the Forest** | Shire Town → Old Forest → Barrow-downs | **Cameo:** 25 Sep, the Black Riders at the Bucklebury Ferry, seen from the far bank as the ferry pulls away. The East Road is watched, so the player goes through the Old Forest and over the Barrow-downs. | `ME Barrow-wight` | The wight's hoard: take the gold (+5 corruption, +gold) or leave it. `ME Bombadils House` as an optional rest. |
 | 103 | **The Sign of the Prancing Pony** | Bree | 29–30 Sep: Bree is uneasy. A glimpse of a weather-beaten Ranger in a corner (Strider, rumour only). Bill Ferny and a squint-eyed southerner are buying news of hobbits. The player learns the southerners come from Saruman's side of the mountains. | `ME Bill Ferny`, `ME Southern Ruffian` | Ferny offers silver for the player's news (+5 corruption) or the player refuses. Either way he now knows the player's face. |
-| 104 | **The Last Homely House** | Weathertop → Trollshaws → Rivendell | Early–mid Oct: the burnt marks on Weathertop, stone trolls in the Trollshaws, a glimpse of a white horse on the road (Glorfindel, rumour). **Hub:** Rivendell. **Cameo:** 25 Oct, the player is among the many messengers in Rivendell on the day of the Council of Elrond, outside the council itself. The news of Saruman's southerners matters a little. | `Troll` / `Stone Troll` in the Trollshaws; `ME Elf-lord of Rivendell` (an honour duel to be received) | Sets `act` = 2. Rivendell offers a small corruption cleansing (Elrond's house). |
+| 104 | **The Last Homely House** | Weathertop → Trollshaws → Rivendell | Early–mid Oct: the burnt marks on Weathertop, stone trolls in the Trollshaws, a glimpse of a white horse on the road (Glorfindel, rumour). **Hub:** Rivendell. **Cameo:** 25 Oct, the player is among the many messengers in Rivendell on the day of the Council of Elrond, outside the council itself. The news of Saruman's southerners matters a little. | A troll near the Trollshaws (the scaffold has no Elf-lord honour duel yet) | Sets `act` = 2. Rivendell offers a small corruption cleansing (Elrond's house). |
 
 ### Dunlending (Shadow): "The White Hand's Silver"
 
-Start: `ME Dunland Town`. ❓ race: a new race **Dunlending** (reuses the Man sprite) or **Man** with chosen colours. The player is a young hillman of a clan that remembers the Forgoil (the "Strawheads" of Rohan) took their land.
+Start: `ME Dunland Town`, folk **Dunlending** (S13; suggested colours R/B). The player is a young hillman of a clan that remembers the Forgoil (the "Strawheads" of Rohan) took their land.
 
 | # | Quest | Where | What happens | Duels | Choice / flags |
 | --- | --- | --- | --- | --- | --- |
@@ -154,7 +155,7 @@ Start: `ME Dunland Town`. ❓ race: a new race **Dunlending** (reuses the Man sp
 
 ### Work packages after the design is agreed
 
-1. **Data:** two origins in `config.json`, 8 story quests (101–104, 111–114) in `quests.json` with dialogs, `onDefeat` escape dialogs for the Black Rider (a quest variant enemy so normal spawns stay as they are), the act flag. Possibly a `Dunlending` race in `heroes.json`.
+1. **Data:** two origins in `config.json`, 8 story quests (101–104, 111–114) in `quests.json` with dialogs, `onDefeat` escape dialogs for the Black Rider (a quest variant enemy so normal spawns stay as they are), the act flag. The folk `Dunlending` in `heroes.json`. ✅ (scaffold)
 2. **Tests:** one dev-API test per origin that walks the arc with `flag set` and `teleport`, plus `check.sh`.
 3. **Later:** act switching (enemy overrides by `act`), shop stock per act, custom cards (S6).
 

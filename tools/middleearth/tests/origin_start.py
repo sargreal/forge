@@ -6,7 +6,7 @@
 2. Quest 9001 stage 1 (QuestFlag, mapFlagValue 2) completes from two `advanceQuestFlag`s (console
    `flag advance`), stage 2 (CharacterFlag with a `condition` that already holds) on activation.
 3. An unknown origin is refused.
-4. A default new game picks the first non-hidden origin ("Wizard's Hollow": Spawn + quest 28).
+4. A new game as a Man picks the catch-all origin ("Wizard's Hollow": Spawn + quest 28).
 
 Usage: tools/middleearth/tests/origin_start.py [--keep]  (own game unless one answers; DISPLAY_NUM)
 """
@@ -57,7 +57,7 @@ def run(g):
     step("unknown origin refused")
 
     step("default new game")
-    g.new_game(plane="MiddleEarth", name="Tester", difficulty="Normal", colors="W", mode="Constructed")
+    g.new_game(plane="MiddleEarth", name="Tester", difficulty="Normal", race="Man", colors="W", mode="Constructed")
     g.wait("inMap=spawn.tmx", 30000)
     s = g.state()
     check(s["player"].get("origin") == "Wizard's Hollow", "default origin is %r" % s["player"].get("origin"))

@@ -8629,5 +8629,851 @@
    "waste_town_tribal"
   ]
  },
- {"id": 9001, "isTemplate": true, "storyQuest": true, "name": "Test origin (fixture)", "description": "Test fixture for tools/middleearth/tests/origin_start.py. Only the hidden 'Test' origin issues it.", "stages": [{"id": 1, "name": "Advance test_origin_adv twice", "description": "QuestFlag stage woken by advanceQuestFlag.", "objective": "QuestFlag", "anyPOI": true, "worldMapOK": true, "mapFlag": "test_origin_adv", "mapFlagValue": 2}, {"id": 2, "name": "Condition already holds", "description": "CharacterFlag stage with a flag condition that holds on activation.", "objective": "CharacterFlag", "anyPOI": true, "worldMapOK": true, "prerequisiteIDs": [1], "condition": {"scope": "character", "key": "test_origin", "op": ">=", "val": 1}}]}
+ {
+  "id": 101,
+  "isTemplate": true,
+  "storyQuest": true,
+  "autoTrack": true,
+  "name": "Strange Folk Asking Questions",
+  "description": "September 3018. Black riders are asking questions in the Shire. Warn the hobbits east of the Water.",
+  "offerDialog": {},
+  "prologue": {
+   "text": "It is late September in Hobbiton. The Gaffer is in a state: a black-cloaked rider stopped at his gate last night and asked for 'Baggins' in a voice like a cold wind.",
+   "options": [
+    {
+     "name": "What did you tell him?",
+     "text": "'That Mr. Baggins had gone off to Buckland, and good riddance to strangers,' says the Gaffer. 'You get about, lad. You go and tell folk east of the Water to keep their doors shut.'",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    }
+   ]
+  },
+  "epilogue": {
+   "options": [
+    {
+     "name": "(Continue)"
+    }
+   ],
+   "action": [
+    {
+     "issueQuest": "102"
+    }
+   ]
+  },
+  "failureDialog": {},
+  "declinedDialog": {},
+  "stages": [
+   {
+    "id": 1,
+    "name": "Get past the Black Rider",
+    "description": "A black rider is searching the lanes. Get past it.",
+    "objective": "Hunt",
+    "prerequisiteIDs": [],
+    "prologue": {
+     "text": "A black horse and a cloaked rider are out on the lanes, sniffing at the hedges. Get past it without being caught.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "epilogue": {},
+    "enemyTags": [
+     "StoryRiderShire"
+    ],
+    "worldMapOK": true,
+    "count3": 9999
+   },
+   {
+    "id": 2,
+    "name": "Warn the hobbits east of the Water",
+    "description": "Bring the news to a Shire town.",
+    "objective": "Travel",
+    "prerequisiteIDs": [
+     1
+    ],
+    "prologue": {},
+    "epilogue": {
+     "text": "The hobbits listen, at least the older ones. The Shirriffs promise to keep an eye out. Someone says that riders were seen down by the Bucklebury Ferry too.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "POITags": [
+     "StoryShireTown"
+    ],
+    "anyPOI": true
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "isTemplate": true,
+  "storyQuest": true,
+  "autoTrack": true,
+  "name": "The Ferry and the Forest",
+  "description": "The East Road is watched. Go through the Old Forest and over the Barrow-downs.",
+  "offerDialog": {},
+  "prologue": {},
+  "epilogue": {
+   "options": [
+    {
+     "name": "(Continue)"
+    }
+   ],
+   "action": [
+    {
+     "issueQuest": "103"
+    }
+   ]
+  },
+  "failureDialog": {},
+  "declinedDialog": {},
+  "stages": [
+   {
+    "id": 1,
+    "name": "Enter the Old Forest",
+    "description": "The road is watched. Take the old paths through the Old Forest.",
+    "objective": "Travel",
+    "prerequisiteIDs": [],
+    "prologue": {
+     "text": "At dusk you reach the Brandywine. A small ferry is just pulling away from the near bank, a few hobbits aboard. Behind them, on the landing, a black shape stoops and sniffs. The ferry reaches the far side; the shape stands still on the bank and does not follow.",
+     "options": [
+      {
+       "name": "(Keep away from the road.)",
+       "text": "The riders watch the road. The old paths through the Old Forest and over the Barrow-downs are a worse way, but nobody will look for you there.",
+       "options": [
+        {
+         "name": "(Continue)"
+        }
+       ]
+      }
+     ]
+    },
+    "epilogue": {
+     "text": "The trees seem to lean towards you. Paths close behind you. You keep moving east.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "POITags": [
+     "StoryOldForest"
+    ],
+    "anyPOI": true
+   },
+   {
+    "id": 2,
+    "name": "Cross the Barrow-downs",
+    "description": "Find the way over the Barrow-downs.",
+    "objective": "Travel",
+    "prerequisiteIDs": [
+     1
+    ],
+    "prologue": {},
+    "epilogue": {
+     "text": "Fog rises between the green mounds. A cold voice sings somewhere under the ground.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "POITags": [
+     "StoryBarrowDowns"
+    ],
+    "anyPOI": true
+   },
+   {
+    "id": 3,
+    "name": "Escape the barrows",
+    "description": "Defeat the things that walk the barrows.",
+    "objective": "Defeat",
+    "prerequisiteIDs": [
+     2
+    ],
+    "prologue": {},
+    "epilogue": {
+     "text": "The fog thins. In the open barrow lies an old hoard: gold, and knives of a strange make.",
+     "options": [
+      {
+       "name": "(Take the gold.)",
+       "text": "It is cold in your hands, and heavier than it should be.",
+       "action": [
+        {
+         "addGold": 150
+        },
+        {
+         "addQuestFlag": {
+          "key": "corruption",
+          "val": 5,
+          "min": 0,
+          "max": 100
+         }
+        }
+       ],
+       "options": [
+        {
+         "name": "(Continue)"
+        }
+       ]
+      },
+      {
+       "name": "(Leave the hoard to the dead.)",
+       "text": "You take nothing but the fresh air.",
+       "options": [
+        {
+         "name": "(Continue)"
+        }
+       ]
+      }
+     ]
+    },
+    "POITags": [
+     "StoryBarrowDowns"
+    ],
+    "enemyTags": [
+     "Undead"
+    ],
+    "anyPOI": true,
+    "mixedEnemies": true,
+    "count3": 1,
+    "count4": 0
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "isTemplate": true,
+  "storyQuest": true,
+  "autoTrack": true,
+  "name": "The Sign of the Prancing Pony",
+  "description": "Reach Bree and hear what the Big Folk say.",
+  "offerDialog": {},
+  "prologue": {},
+  "epilogue": {
+   "options": [
+    {
+     "name": "(Continue)"
+    }
+   ],
+   "action": [
+    {
+     "issueQuest": "104"
+    }
+   ]
+  },
+  "failureDialog": {},
+  "declinedDialog": {},
+  "stages": [
+   {
+    "id": 1,
+    "name": "Reach Bree",
+    "description": "Follow the road to Bree.",
+    "objective": "Travel",
+    "prerequisiteIDs": [],
+    "prologue": {},
+    "epilogue": {
+     "text": "The Prancing Pony is full and loud. In a dark corner sits a weather-beaten Man in a green cloak, watching everyone. 'A Ranger,' whispers the landlord, 'calls himself Strider.'",
+     "options": [
+      {
+       "name": "(Listen to the common-room.)",
+       "text": "Bill Ferny, a swarthy Bree-lander, and a squint-eyed stranger from the south are asking about hobbits from the Shire. Ferny sidles up to you with a coin between his fingers.",
+       "options": [
+        {
+         "name": "(Sell him news of the Shire.)",
+         "text": "Ferny grins. The southerner writes something down.",
+         "action": [
+          {
+           "addGold": 60
+          },
+          {
+           "addQuestFlag": {
+            "key": "corruption",
+            "val": 5,
+            "min": 0,
+            "max": 100
+           }
+          }
+         ],
+         "options": [
+          {
+           "name": "(Continue)"
+          }
+         ]
+        },
+        {
+         "name": "(Tell him nothing.)",
+         "text": "Ferny's grin fades. He will remember your face.",
+         "options": [
+          {
+           "name": "(Continue)"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "POITags": [
+     "StoryBree"
+    ],
+    "anyPOI": true
+   },
+   {
+    "id": 2,
+    "name": "Shake off the southerner",
+    "description": "The squint-eyed southerner is following you. Deal with him.",
+    "objective": "Hunt",
+    "prerequisiteIDs": [
+     1
+    ],
+    "prologue": {
+     "text": "When you leave Bree, the squint-eyed southerner is waiting outside the gate.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "epilogue": {
+     "text": "The southerner flees south down the Greenway. He spoke of 'the master at the Ring of Isengard'. Someone in Rivendell should hear that.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "enemyTags": [
+     "StorySoutherner"
+    ],
+    "worldMapOK": true,
+    "count3": 9999
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "isTemplate": true,
+  "storyQuest": true,
+  "autoTrack": true,
+  "name": "The Last Homely House",
+  "description": "Bring your news to Rivendell.",
+  "offerDialog": {},
+  "prologue": {},
+  "epilogue": {
+   "options": [
+    {
+     "name": "(Continue)"
+    }
+   ],
+   "action": [
+    {
+     "setQuestFlag": {
+      "key": "act",
+      "val": 2
+     }
+    }
+   ]
+  },
+  "failureDialog": {},
+  "declinedDialog": {},
+  "stages": [
+   {
+    "id": 1,
+    "name": "Pass Weathertop",
+    "description": "Follow the East Road past Weathertop.",
+    "objective": "Travel",
+    "prerequisiteIDs": [],
+    "prologue": {},
+    "epilogue": {
+     "text": "The hilltop is scorched, as if by fire, and the grass is trampled by many hoofs.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "POITags": [
+     "StoryWeathertop"
+    ],
+    "anyPOI": true
+   },
+   {
+    "id": 2,
+    "name": "Get through the Trollshaws",
+    "description": "Something large is moving in the Trollshaws.",
+    "objective": "Hunt",
+    "prerequisiteIDs": [
+     1
+    ],
+    "prologue": {},
+    "epilogue": {
+     "text": "On the road beyond the Last Bridge you see a white horse far ahead, its bridle glinting. When you reach the spot, it is gone.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "enemyTags": [
+     "StoryTrollshawsTroll"
+    ],
+    "worldMapOK": true,
+    "count3": 9999
+   },
+   {
+    "id": 3,
+    "name": "Reach Rivendell",
+    "description": "Find the hidden valley of Rivendell.",
+    "objective": "Travel",
+    "prerequisiteIDs": [
+     2
+    ],
+    "prologue": {},
+    "epilogue": {
+     "text": "Rivendell is full of strangers: Elves from the Havens, Dwarves from the Lonely Mountain, a Man of Gondor. On the 25th of October they all go into council with Master Elrond. You are not called in, but an Elf writes down what you saw at Bree.",
+     "options": [
+      {
+       "name": "(Rest in the Last Homely House.)",
+       "text": "For the first time in weeks, you sleep without dreams.",
+       "action": [
+        {
+         "addQuestFlag": {
+          "key": "corruption",
+          "val": -5,
+          "min": 0,
+          "max": 100
+         }
+        }
+       ],
+       "options": [
+        {
+         "name": "(Continue)"
+        }
+       ]
+      }
+     ]
+    },
+    "POITags": [
+     "StoryRivendell"
+    ],
+    "anyPOI": true
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "isTemplate": true,
+  "storyQuest": true,
+  "autoTrack": true,
+  "name": "Old Grudges",
+  "description": "September 3018. Men from Isengard bring silver to the hill-clans.",
+  "offerDialog": {},
+  "prologue": {
+   "text": "Your clan remembers the old wrongs. The Strawheads of Rohan took the grasslands, and now men from Isengard come with silver and promises. The clans argue about whether to listen.",
+   "options": [
+    {
+     "name": "(Go and find out.)"
+    }
+   ]
+  },
+  "epilogue": {
+   "options": [
+    {
+     "name": "(Continue)"
+    }
+   ],
+   "action": [
+    {
+     "issueQuest": "112"
+    }
+   ]
+  },
+  "failureDialog": {},
+  "declinedDialog": {},
+  "stages": [
+   {
+    "id": 1,
+    "name": "Settle the feud",
+    "description": "A rival clan's champion is in your way. Beat him.",
+    "objective": "Hunt",
+    "prerequisiteIDs": [],
+    "prologue": {
+     "text": "The rival clan's champion has come to settle the old feud. Nobody will listen to you until it is settled.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "epilogue": {},
+    "enemyTags": [
+     "StoryClanChampion"
+    ],
+    "worldMapOK": true,
+    "count3": 9999
+   },
+   {
+    "id": 2,
+    "name": "Speak for your clan",
+    "description": "Bring the clans together at the village.",
+    "objective": "Travel",
+    "prerequisiteIDs": [
+     1
+    ],
+    "prologue": {},
+    "epilogue": {
+     "text": "Men from Isengard pour silver onto the table. 'The White Hand remembers the wrongs done to you by the Strawheads,' says their leader.",
+     "options": [
+      {
+       "name": "(Take the White Hand's silver.)",
+       "text": "It is good silver.",
+       "action": [
+        {
+         "addGold": 100
+        },
+        {
+         "addQuestFlag": {
+          "key": "corruption",
+          "val": 5,
+          "min": 0,
+          "max": 100
+         }
+        }
+       ],
+       "options": [
+        {
+         "name": "(Continue)"
+        }
+       ]
+      },
+      {
+       "name": "(Go on your clan's honour alone.)",
+       "text": "The men of Isengard shrug. They have plenty of silver.",
+       "options": [
+        {
+         "name": "(Continue)"
+        }
+       ]
+      }
+     ]
+    },
+    "POITags": [
+     "StoryDunlendingVillage"
+    ],
+    "anyPOI": true
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "isTemplate": true,
+  "storyQuest": true,
+  "autoTrack": true,
+  "name": "The Squint-eyed Southerner",
+  "description": "Join Saruman’s agent in Bree.",
+  "offerDialog": {},
+  "prologue": {},
+  "epilogue": {
+   "options": [
+    {
+     "name": "(Continue)"
+    }
+   ],
+   "action": [
+    {
+     "issueQuest": "113"
+    }
+   ]
+  },
+  "failureDialog": {},
+  "declinedDialog": {},
+  "stages": [
+   {
+    "id": 1,
+    "name": "Reach Tharbad",
+    "description": "Go north along the Greenway to Tharbad.",
+    "objective": "Travel",
+    "prerequisiteIDs": [],
+    "prologue": {
+     "text": "The White Hand wants news of 'hobbits' and of the Shire's pipe-weed trade. A man of Isengard waits in Bree. Go north up the Greenway and join him.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "epilogue": {},
+    "POITags": [
+     "StoryTharbad"
+    ],
+    "anyPOI": true
+   },
+   {
+    "id": 2,
+    "name": "Get past the Ranger",
+    "description": "A Ranger watches the Greenway.",
+    "objective": "Hunt",
+    "prerequisiteIDs": [
+     1
+    ],
+    "prologue": {},
+    "epilogue": {},
+    "enemyTags": [
+     "StoryGreenwayRanger"
+    ],
+    "worldMapOK": true,
+    "count3": 9999
+   },
+   {
+    "id": 3,
+    "name": "Reach Bree",
+    "description": "Find the squint-eyed southerner in Bree.",
+    "objective": "Travel",
+    "prerequisiteIDs": [
+     2
+    ],
+    "prologue": {},
+    "epilogue": {
+     "text": "The squint-eyed southerner and Bill Ferny drink in a corner of the Prancing Pony and watch a group of hobbits. 'We frighten them a bit tonight,' says the southerner.",
+     "options": [
+      {
+       "name": "(Help frighten the inn.)",
+       "text": "Shouts, a broken window, a hobbit running.",
+       "action": [
+        {
+         "addQuestFlag": {
+          "key": "corruption",
+          "val": 3,
+          "min": 0,
+          "max": 100
+         }
+        }
+       ],
+       "options": [
+        {
+         "name": "(Continue)"
+        }
+       ]
+      },
+      {
+       "name": "(Just watch and listen.)",
+       "text": "You hear the name 'Baggins' twice.",
+       "options": [
+        {
+         "name": "(Continue)"
+        }
+       ]
+      }
+     ]
+    },
+    "POITags": [
+     "StoryBree"
+    ],
+    "anyPOI": true
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "isTemplate": true,
+  "storyQuest": true,
+  "autoTrack": true,
+  "name": "Fire on the West-march",
+  "description": "Raid a Rohirrim outpost on the West-march.",
+  "offerDialog": {},
+  "prologue": {},
+  "epilogue": {
+   "options": [
+    {
+     "name": "(Continue)"
+    }
+   ],
+   "action": [
+    {
+     "issueQuest": "114"
+    }
+   ]
+  },
+  "failureDialog": {},
+  "declinedDialog": {},
+  "stages": [
+   {
+    "id": 1,
+    "name": "Raid the West-march",
+    "description": "Beat the riders guarding the outpost.",
+    "objective": "Hunt",
+    "prerequisiteIDs": [],
+    "prologue": {
+     "text": "Back in Dunland, the clans want a sign that the Strawheads can be beaten. Lead a raid on an outpost of the West-march.",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "epilogue": {
+     "text": "The riders flee. Black crows circle above the steading.",
+     "options": [
+      {
+       "name": "(Spare the herdsmen.)",
+       "text": "They run east. The story will spread.",
+       "options": [
+        {
+         "name": "(Continue)"
+        }
+       ]
+      },
+      {
+       "name": "(Burn the steading.)",
+       "text": "The smoke can be seen from Isengard.",
+       "action": [
+        {
+         "addGold": 120
+        },
+        {
+         "addQuestFlag": {
+          "key": "corruption",
+          "val": 10,
+          "min": 0,
+          "max": 100
+         }
+        }
+       ],
+       "options": [
+        {
+         "name": "(Continue)"
+        }
+       ]
+      }
+     ]
+    },
+    "enemyTags": [
+     "StoryWestmarchRider"
+    ],
+    "worldMapOK": true,
+    "count3": 9999
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "isTemplate": true,
+  "storyQuest": true,
+  "autoTrack": true,
+  "name": "The Muster of the White Hand",
+  "description": "Go to Isengard and be sworn to the White Hand.",
+  "offerDialog": {},
+  "prologue": {},
+  "epilogue": {
+   "options": [
+    {
+     "name": "(Continue)"
+    }
+   ],
+   "action": [
+    {
+     "setQuestFlag": {
+      "key": "act",
+      "val": 2
+     }
+    }
+   ]
+  },
+  "failureDialog": {},
+  "declinedDialog": {},
+  "stages": [
+   {
+    "id": 1,
+    "name": "Go to Isengard",
+    "description": "Answer the summons to Isengard.",
+    "objective": "Travel",
+    "prerequisiteIDs": [],
+    "prologue": {},
+    "epilogue": {
+     "text": "Uruk-hai guard the gate of the Ring of Isengard. One of them looks you over. 'Prove yourself, hillman.'",
+     "options": [
+      {
+       "name": "(Continue)"
+      }
+     ]
+    },
+    "POITags": [
+     "StoryIsengard"
+    ],
+    "anyPOI": true
+   },
+   {
+    "id": 2,
+    "name": "Prove your worth",
+    "description": "Win a duel inside Isengard.",
+    "objective": "Defeat",
+    "prerequisiteIDs": [
+     1
+    ],
+    "prologue": {},
+    "epilogue": {
+     "text": "You are brought to the foot of Orthanc with the clan leaders. A tall old man in white speaks from the steps, and his voice makes every promise sound reasonable. High above, the tower's pinnacle is empty: the grey wizard who was held there escaped on an eagle, the Uruks whisper.",
+     "options": [
+      {
+       "name": "(Swear to the White Hand.)"
+      }
+     ]
+    },
+    "POITags": [
+     "StoryIsengard"
+    ],
+    "enemyTags": [
+     "Wizard"
+    ],
+    "anyPOI": true,
+    "mixedEnemies": true,
+    "count3": 1,
+    "count4": 0
+   }
+  ]
+ },
+ {
+  "id": 9001,
+  "isTemplate": true,
+  "storyQuest": true,
+  "name": "Test origin (fixture)",
+  "description": "Test fixture for tools/middleearth/tests/origin_start.py. Only the hidden 'Test' origin issues it.",
+  "stages": [
+   {
+    "id": 1,
+    "name": "Advance test_origin_adv twice",
+    "description": "QuestFlag stage woken by advanceQuestFlag.",
+    "objective": "QuestFlag",
+    "anyPOI": true,
+    "worldMapOK": true,
+    "mapFlag": "test_origin_adv",
+    "mapFlagValue": 2
+   },
+   {
+    "id": 2,
+    "name": "Condition already holds",
+    "description": "CharacterFlag stage with a flag condition that holds on activation.",
+    "objective": "CharacterFlag",
+    "anyPOI": true,
+    "worldMapOK": true,
+    "prerequisiteIDs": [
+     1
+    ],
+    "condition": {
+     "scope": "character",
+     "key": "test_origin",
+     "op": ">=",
+     "val": 1
+    }
+   }
+  ]
+ }
 ]

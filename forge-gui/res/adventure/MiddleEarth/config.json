@@ -169,6 +169,8 @@
 	  "Lord of the Rings"
 	],
   "origins": [
+    {"name": "Hobbit of the Shire", "races": ["Hobbit"], "startPOI": "ME Hobbiton", "respawnPOI": "ME Hobbiton", "introQuest": "101", "characterFlags": {"allegiance": 1, "origin": 1}, "questFlags": {"act": 1}},
+    {"name": "Dunlending", "races": ["Dunlending"], "startPOI": "ME Dunland Town", "respawnPOI": "ME Dunland Town", "introQuest": "111", "characterFlags": {"allegiance": 2, "origin": 2}, "questFlags": {"act": 1}},
     { "name": "Wizard's Hollow", "startPOI": "Spawn", "introQuest": "28" },
     { "name": "Test", "hidden": true, "startPOI": "ME Hobbiton", "respawnPOI": "ME Hobbiton", "introQuest": "9001",
       "characterFlags": { "test_origin": 1 }, "questFlags": { "test_origin_q": 3 } }

@@ -469,6 +469,20 @@ public class AdventureQuestController implements Serializable {
         for(AdventureQuestData currentQuest : Current.player().getQuests()) {
             currentQuest.updateStages(event);
         }
+        //Fork: a Hunt target that beat the player is still hunted while its stage is active, so it respawns
+        //(without this the quest was stuck: the sprite was gone and the orphan fix only runs without a target)
+        for (AdventureQuestData currentQuest : Current.player().getQuests()) {
+            for (AdventureQuestStage s : currentQuest.stages) {
+                if (s.objective == ObjectiveTypes.Hunt && s.getStatus() == QuestStatus.ACTIVE
+                        && s.getTargetSprite() == defeatedBy) {
+                    //a fresh sprite: the old one is being removed from the world (removeAfterEffects)
+                    EnemySprite again = new EnemySprite(defeatedBy.getData());
+                    again.questStageID = defeatedBy.questStageID;
+                    s.setTargetSprite(again);
+                    enemySpriteList.add(again);
+                }
+            }
+        }
         activateNextStages();
     }
 

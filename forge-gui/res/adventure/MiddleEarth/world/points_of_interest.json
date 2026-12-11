@@ -29,7 +29,8 @@
    "Capital",
    "BiomeGreen",
    "Sidequest",
-   "QuestSource"
+   "QuestSource",
+   "StoryHobbiton"
   ],
   "offsetX": -0.02066,
   "offsetY": 0.08571,
@@ -59,7 +60,8 @@
    "Capital",
    "BiomeBlue",
    "Sidequest",
-   "QuestSource"
+   "QuestSource",
+   "StoryRivendell"
   ],
   "offsetX": 0.01795,
   "offsetY": -0.10488
@@ -132,7 +134,8 @@
    "TownGeneric",
    "BiomeColorless",
    "Sidequest",
-   "QuestSource"
+   "QuestSource",
+   "StoryBree"
   ],
   "offsetX": 0.08653,
   "offsetY": -0.1241
@@ -189,7 +192,8 @@
    "TownIdentity",
    "BiomeColorless",
    "Sidequest",
-   "QuestSource"
+   "QuestSource",
+   "StoryTharbad"
   ],
   "offsetX": -0.0596,
   "offsetY": 0.2314
@@ -435,7 +439,8 @@
    "TownGeneric",
    "BiomeGreen",
    "Sidequest",
-   "QuestSource"
+   "QuestSource",
+   "StoryShireTown"
   ]
  },
  {
@@ -483,7 +488,8 @@
    "TownGeneric",
    "BiomeBlack",
    "Sidequest",
-   "QuestSource"
+   "QuestSource",
+   "StoryDunlandTown"
   ]
  },
  {
@@ -714,7 +720,8 @@
    "Dungeon",
    "Sidequest",
    "BiomeBlack",
-   "Graveyard"
+   "Graveyard",
+   "StoryBarrowDowns"
   ],
   "offsetX": 0.05736,
   "offsetY": -0.22169
@@ -733,7 +740,8 @@
    "Cave",
    "Sidequest",
    "BiomeGreen",
-   "EvilGrove"
+   "EvilGrove",
+   "StoryOldForest"
   ],
   "offsetX": 0.03716,
   "offsetY": -0.1588
@@ -752,7 +760,8 @@
    "Dungeon",
    "Sidequest",
    "BiomeBlack",
-   "Graveyard"
+   "Graveyard",
+   "StoryWeathertop"
   ],
   "offsetX": 0.21446,
   "offsetY": -0.08072
@@ -770,7 +779,8 @@
    "Hostile",
    "Cave",
    "Sidequest",
-   "BiomeRed"
+   "BiomeRed",
+   "StoryTrollshaws"
   ],
   "offsetX": 0.36035,
   "offsetY": 0.00602
@@ -1034,7 +1044,8 @@
    "Hostile",
    "Dungeon",
    "Sidequest",
-   "Fort"
+   "Fort",
+   "StoryIsengard"
   ],
   "offsetX": -0.4259,
   "offsetY": 0.06908
@@ -1832,7 +1843,8 @@
    "TownGeneric",
    "BiomeBlack",
    "Sidequest",
-   "QuestSource"
+   "QuestSource",
+   "StoryDunlendingVillage"
   ]
  },
  {

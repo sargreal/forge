@@ -16,6 +16,13 @@
       "maleAvatar": "Human_m"
     },
     {
+      "name": "Dunlending",
+      "female": "sprites/heroes/human_f.atlas",
+      "male": "sprites/heroes/human_m.atlas",
+      "femaleAvatar": "Human_f",
+      "maleAvatar": "Human_m"
+    },
+    {
       "name": "Elf",
       "female": "sprites/heroes/elf_f.atlas",
       "male": "sprites/heroes/elf_m.atlas",

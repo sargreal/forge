@@ -50,7 +50,7 @@ def option_index(dialog, text):
 
 def run(g):
     step("new game")
-    g.new_game(plane="MiddleEarth", name="Tester", difficulty="Normal", colors="W", mode="Constructed")
+    g.new_game(plane="MiddleEarth", name="Tester", difficulty="Normal", race="Man", colors="W", mode="Constructed")
     g.wait("inMap=spawn.tmx", 30000)
     g.wait("dialogOpen", 15000)
     d = g.dialog()
