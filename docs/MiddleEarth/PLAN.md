@@ -35,7 +35,7 @@
 | Starter decks | ✅ All in-pool. Constructed: 15 ME faction decks (Easy mono, Normal allied, Hard enemy pairs). Standard: official LTR Jumpstart packs. Pile: pool-filtered templates. All 15 constructed decks measure 42–59% against the LTR Starter Kits (round 2 tuning). |
 | Enemies | ✅ 532 in the plane's `enemies.json`: the common copy, 34 Shadow (WP5) + 15 re-themed generics, and 34 Free Peoples/wild (WP6, merged from `enemies-free.fragment.json` with `tools/middleearth/merge-enemies.py`). All 43 biomes spawn only ME enemies (61 distinct). Town/dungeon map enemies are re-themed too. 540 entries in total. |
 | Shops / items / heroes | ✅ 250 ME shops (all 243 shop names requested by the plane's maps exist), 107 items incl. 27 ME items (Sting, Mithril Coat, Andúril, The One Ring…), races Hobbit/Man/Elf/Dwarf/Wizard (reused sprites). |
-| Fixed Tiled world | ❌ Not started (Phase 2). |
+| Fixed Tiled world | ✅ Chunked Tiled world (Phase 2c/2d-1). All POIs placed and all roads drawn by hand (2026-12-11). |
 
 World after WP3 (generated, north is up):
 
@@ -105,7 +105,7 @@ Original plan: fill the biome `enemies` lists with ME enemies per region (all 43
 - Moving a POI across chunks needs cut and paste in Tiled.
 - 2d-1 limits: a moved clutter object may show a different variant in the game (the variant comes from the position); the Roads layer shows only the centre tile in Tiled (a Wang set could fix the look); Tiled rounds clutter positions to ~0.01 px on save.
 - Structures (mountains, Mordor) are anchored on the biome JSON bounding boxes. When painting a biome far outside its box, update `startPointX/Y` and `width/height` (a candidate for automation).
-- Optional `Roads` layer.
+- ~~Optional `Roads` layer.~~ Done: hand-drawn roads in every chunk (2026-12-11). The network deliberately follows the canon roads, so it is not fully connected (Erebor/Dale and Wilderland are separate).
 - Distinct tilesets per region: Shire, Eriador, Rohan and Gondor all use the Green tileset, so their borders don't show.
 - Review the proportions (Lindon width, Rhûn, the Harad coast).
 - Optional minor rivers.
@@ -155,7 +155,7 @@ Keep this list complete, because it is what makes upstream merges predictable.
 
 ## Known issues / backlog
 
-- POIs outside their biome after the user's repaint (WorldSim lists them; the user will move them). Earlier list: Elf-haven, Thorin's Halls, Grey Havens, Nogrod, Lond Galen, Abandoned Mine, Eryn Vorn Lodge, Mountain Cave. Move them or repaint in Tiled. Also check `ered_nimrais_west` (3 pieces, 14% of its box) and `ered_luin_south` (2 pieces) for stray paint: stray pieces stretch the structure area.
+- 18 POIs stand on a different biome tile than the biome that lists them ([notes/poi-todo.md](notes/poi-todo.md)). Harmless with the fixed world (biome POI lists only feed the random generator and the checks); fix only where the painted region is wrong. Also check `ered_nimrais_west` (3 pieces, 14% of its box) and `ered_luin_south` (2 pieces) for stray paint: stray pieces stretch the structure area.
 - Run 2 limits: `endGame` shares the dialog window (put it last in a chain); "Main menu" from the ending doesn't save; `onDefeat` inside POI maps isn't covered by the GUI tests; extra status-flag labels sit below the HUD panel over the map. More test fixtures (keyed on `test_*`): the `test_flag_effect` flagEffect, the item `Test Cursed Band`, the enemy `Test Boss Loss`.
 - Story-engine test fixtures live in the ME data, keyed on `test_*` flags that normal play never sets: shire biome overrides, Lembas in the `GreenItems` shop, Forest Capital POI conditions, the hidden origin `Test`, story quest 9001. Keep or move them when real content lands.
 - Flags are bytes (−128..127): `set` truncates, `advance` wraps at 127. Run 2's add action must clamp.
@@ -187,6 +187,7 @@ Keep this list complete, because it is what makes upstream merges predictable.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-11 | POIs and roads finished by the user in Tiled (4,450 road tiles in 3 networks that follow the canon roads; Lake-town reached by a road onto the Long Lake; High Pass road fixed). Static check: all 115 placed POIs reference existing entries, none outside its chunk, no upstream names left. Gollum's Cave moved from the `emyn_muil` to the `misty_mountains` POI list to match its placement. `notes/poi-todo.md` regenerated (18 harmless list-vs-paint differences). |
 | 2026-12-10 | POI names: the upstream capital names are gone (`Plains Capital` → `ME Minas Tirith`, `Forest Capital` → `ME Hobbiton`, `Island Capital` → `ME Rivendell`, `Mountain Capital` → `ME Erebor`, `Swamp Capital` → `ME Umbar`, `Black Castle` → `ME Barad-dur`; biomes, chunks, overview, teleport items, Test origin, tests and `make_biome_map.py` follow). Only `Spawn` stays, the engine needs it. Invented town names replaced with canon ones (Arda-Maps `Location.csv`): Mithlond Quay → Forlond (Mithlond is the Grey Havens), Elf-haven → Harlond, Upper Vale → Rhosgobel. Verified in the game: all 16 new-biome POIs and the 6 renamed ones open with no exceptions; check 0 errors; `origin_start` and `flags_and_world_state` pass. Also: removed 2 unused imports (checkstyle had failed CI since 2026-11-28) and made Original Art skip `Type=Other` sets (see Engine changes). |
 | 2026-11-28 | POIs for the new biomes (Sonnet agent): 19 new places; coordinator removed 3 duplicates of existing places (Amon Sûl = Weathertop, Old Man Willow ≈ Old Forest, Last Bridge) and made biome POI membership semantic (Weathertop → weather_hills, Isengard → isengard, Morannon → dagorlad, Fornost → arnor, Old Forest → old_forest, Trollshaws → trollshaws, Emyn Muil cave → emyn_muil, Dale/Thranduil/Iron Hills back to their regions). Positions are the user's to move: `notes/poi-todo.md` lists the 67 places outside their region and the 3 unreachable ones (Corsair Fort, Tolfalas, Umbar). check 0 errors. |
 | 2026-11-28 | 11 new named biomes (Sonnet agent): dagorlad, orocarni, emyn_muil, old_forest, trollshaws, weather_hills, arnor, ithilien, withered_heath, dunland, isengard (appended, so tile ids 42–52; existing ids unchanged, chunk data verified identical). Town-name lists, enemies (start-near regions mostly difficulty 0.1), editor colours/labels (closest pair ΔE 9.0, harlindon/dunland). 53 biomes; to be painted by the user. See `notes/new-biomes.md`. |
