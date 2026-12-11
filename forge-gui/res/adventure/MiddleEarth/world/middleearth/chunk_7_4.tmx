@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="150" height="150" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="1">
+ <tileset firstgid="1" source="biomes.tsx"/>
+ <tileset firstgid="57" source="roads.tsx"/>
+ <tileset firstgid="58" source="clutter.tsx"/>
+ <layer id="1" name="Biomes" width="150" height="150">
+  <data encoding="base64" compression="zlib">
+   eJzt3TFuwkAQhlE66pzCTe5/vigFUoQMMd75d9f2K15tz/AJEEjr++12u0Oj7yej74dz0BUpuiJBV6ToigRdkaArEnRFgq5I0BXV/M5Agq6o5n8cKj33pCsq6IoEXZGgKxJ0RYKuqPKqJV2x15amdMWndEWCrkjQFSm6IkVXJOmKFF2RoCuq+RwkQVck6IoEXZGgKxJ0RYquSNEVKboiRVcAAAAAAAAAAAAAAAAAAAAAAAAAsO73vL7lhdH3xjE9zoFc/jH6PpnXu+daLhuNnoF5bHkO77LR6FmYw9bnhi8bjZ6H8bY29a6rrxWj5+IYTa11tdaTrq7r054e3nWkrWvb29SerrR1fi09tXSlrXOq6Km1K32dS2VTFV1p6xxm7Epb56ArZu9LVyTa0xWJvnRFoi9dUUVXJOmKFF2RoCsSdEWCrkjQFQm6IkFXJOiKBF2RUNWVtvhLVyToigRdkaApEjRFgq5I0BQJuiJBUyToigRNkaApEjRFgq5I0BUJvl+RoCsS/M5Agq5I2NuVtub16gy9nvegq3P579xPXZHoqldbujqmtU4+PQu7pc30ecij93s1lWf3J7V2pS9N6eq4RncyqittaUpXc3j1mhy9KV3N19RZ6CrfyNWa0lW/95wrNaWrfE9XpStN6UpDFXrMqKvrNpWcVVf9dt16rdYZes6tqcyOq6/XOkPvHeiqZq/J6x1hfl3V7TZ9rVnn1hW9e6rsavQemKMlXTF7V6P3ga6Y3wxdjd4B87alK3TFUbr6AcoycfQ=
+  </data>
+ </layer>
+ <layer id="3" name="Roads" width="150" height="150">
+  <data encoding="base64" compression="zlib">
+   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMCnAV+fAAE=
+  </data>
+ </layer>
+ <objectgroup id="4" name="Clutter"/>
+ <imagelayer id="5" name="Reference" opacity="0.5">
+  <image source="../../../../../../docs/MiddleEarth/reference/chunks/chunk_7_4.png" width="2400" height="2400"/>
+ </imagelayer>
+ <objectgroup id="2" name="POI"/>
+</map>
