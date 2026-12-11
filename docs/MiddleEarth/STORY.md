@@ -1,6 +1,6 @@
 # Middle-earth Adventure: Story Concept
 
-> **Draft v0.5, a working document.** This is the high-level design we refine together before any quest is implemented. Decisions go into the table below. Open points are marked ❓.
+> **Draft v0.6, a working document.** This is the high-level design we refine together before any quest is implemented. Decisions go into the table below. Open points are marked ❓.
 
 ## Decisions so far
 
@@ -129,29 +129,39 @@ Act I runs from about 22 September to 25 October 3018. Both origins are 4 story 
 - Flags: character `allegiance` (1 = Free, 2 = Shadow) and `origin` (1 = Hobbit, 2 = Dunlending), quest `act` (1 at start).
 - Corruption (quest flag `corruption`, 0..100) only moves through **small, optional choices** in act I (+3 to +10). Nothing in act I forces it.
 - Boss-like canon foes (the Black Riders) are **escapes, not kills**: their duels use `onDefeat` with `noPenalty`, and winning means "you got away", never "you slew a Nazgûl" (pillar 3, "Where Magic gets weird").
-- **The two arcs cross in Bree** (late September): the Hobbit sees Saruman's southerners at work; the Dunlending *is* one of them. Each side duels the other side's people there (a southern ruffian, a Ranger).
+- **The two arcs cross over Saruman's pipe-weed trade** (late September): the Hobbit meets Saruman's southern men in the Southfarthing (quest 103), the Dunlending escorts one of them (quest 114).
 
-### Hobbit of the Shire (Free): "A Message for Rivendell"
+### Hobbit of the Shire (Free): "Fear! Fire! Foes!" (v0.6, replaces "A Message for Rivendell")
 
-Start: `ME Hobbiton`, folk Hobbit (suggested colours G/W). The player is a young hobbit with a reputation for wandering, the kind of hobbit the Shire mutters about.
+> User review 2026-12-11: the v0.5 arc was Frodo's own journey with a stranger trailing behind him, and nothing made a lone hobbit leave the Shire. v0.6 keeps the player **in the Shire for most of act I**, close to Frodo's departure but never in his place. ❓ Waiting for the user's pick between this and "play Frodo's story" (the latter would clash with pillar 1 and the Ring branches of S9, which need Frodo as a separate figure).
+>
+> Canon note: Bilbo's farewell party was on 22 Sep **3001**, 17 years before act I. The canon party that falls into act I is **Frodo's own farewell party at Bag End, 22 Sep 3018** (his 50th birthday, after he sold Bag End to the Sackville-Bagginses).
+
+Start: `ME Hobbiton`, folk Hobbit (suggested colours G/W). The player is a young hobbit from Hobbiton or Bywater: everyday Shire life, with the Shadow arriving at the edges.
 
 | # | Quest | Where | What happens | Duels | Choice / flags |
 | --- | --- | --- | --- | --- | --- |
-| 101 | **Strange Folk Asking Questions** | Hobbiton → Shire Town | 22–23 Sep: a black-cloaked rider asks the Gaffer about "Baggins". The Shirriffs laugh it off. The player goes to warn the hobbits east of the Water. On the road a rider sniffs at the hedges (escape duel). | `Black Rider` (escape, `noPenalty`); a `Hobbit Troublemaker` for practice | — |
-| 102 | **The Ferry and the Forest** | Shire Town → Old Forest → Barrow-downs | **Cameo:** 25 Sep, the Black Riders at the Bucklebury Ferry, seen from the far bank as the ferry pulls away. The East Road is watched, so the player goes through the Old Forest and over the Barrow-downs. | `ME Barrow-wight` | The wight's hoard: take the gold (+5 corruption, +gold) or leave it. `ME Bombadils House` as an optional rest. |
-| 103 | **The Sign of the Prancing Pony** | Bree | 29–30 Sep: Bree is uneasy. A glimpse of a weather-beaten Ranger in a corner (Strider, rumour only). Bill Ferny and a squint-eyed southerner are buying news of hobbits. The player learns the southerners come from Saruman's side of the mountains. | `ME Bill Ferny`, `ME Southern Ruffian` | Ferny offers silver for the player's news (+5 corruption) or the player refuses. Either way he now knows the player's face. |
-| 104 | **The Last Homely House** | Weathertop → Trollshaws → Rivendell | Early–mid Oct: the burnt marks on Weathertop, stone trolls in the Trollshaws, a glimpse of a white horse on the road (Glorfindel, rumour). **Hub:** Rivendell. **Cameo:** 25 Oct, the player is among the many messengers in Rivendell on the day of the Council of Elrond, outside the council itself. The news of Saruman's southerners matters a little. | A troll near the Trollshaws (the scaffold has no Elf-lord honour duel yet) | Sets `act` = 2. Rivendell offers a small corruption cleansing (Elrond's house). |
+| 101 | **A Farewell at Bag End** | Hobbiton, Bywater | ~20–22 Sep. Bag End is sold to the Sackville-Bagginses, and Frodo is "moving to Buckland". The player helps with errands for the move and the farewell party: a dispute with Ted Sandyman at the Bywater mill, Lobelia's complaints. **Cameo:** Frodo's farewell party (Frodo, Sam, Merry, Pippin), the player as a guest or helper, never in the inner circle. | `ME Hobbit Troublemaker` (Ted Sandyman and friends) | — |
+| 102 | **Strange Folk Asking Questions** | Hobbiton → Farmer Maggot's (Marish) | 23–24 Sep: a black rider asks the Gaffer about "Baggins", then shows up at Farmer Maggot's. The player meets a rider on a lane. The duel is a **contest of will**: the rider wants to know where Baggins went. | `ME Story Black Rider Shire` (escape on loss, `noPenalty`) | Tell the rider "Buckland" (+10 corruption: the Shadow's first hook) or hold your tongue. |
+| 103 | **Pipe-weed and Strangers** | Southfarthing (a Shire town) | Late Sep: rough Men from the south hang about the Southfarthing, buying up pipe-weed for Lotho Sackville-Baggins' dealings with Isengard. The Shirriffs are out of their depth. **Crosses the Dunlending arc** (quest 112). | `ME Story Squint-eyed Southerner` / `ME Southern Ruffian` | Take Lotho's money to look away (+5 corruption, gold) or report the men. |
+| 104 | **The Horn of Buckland** | Buckland (Crickhollow) | Night of 29–30 Sep: riders attack the house at Crickhollow. Fatty Bolger flees and the Horn-call of Buckland sounds: "Fear! Fire! Foes! Awake!" The player helps raise Buckland, and the riders break out through the North-gate. | `ME Story Black Rider Shire` (now a fight, not an escape), `ME Barrow-wight`? ❓ | Sets `act` = 2 for the Shire, or leads into 105. |
+| 105 | *(optional finale)* **News for Rivendell** | Bree → Rivendell | October: the Shire sends word east. The player reaches Rivendell around the Council of Elrond (25 Oct) as one of the many messengers (the original hub cameo). | `ME Story Troll of the Trollshaws` | Sets `act` = 2. ❓ Is the hub in Rivendell still wanted, or does the Hobbit's act I end in Buckland? |
 
-### Dunlending (Shadow): "The White Hand's Silver"
+### Dunlending (Shadow): "The White Hand's Silver" (v0.6)
+
+> User review 2026-12-11: the arc fits, but v0.5 went too fast. In act I Saruman is **not yet openly at war with Rohan** (the first battle at the Fords of Isen is in February 3019, act II). So act I is about **secret** work: persuading the clans, spying, quiet errands. No open raid on Rohan, no open muster at Isengard. The crebain are Saruman's spies and messengers, not a duel.
 
 Start: `ME Dunland Town`, folk **Dunlending** (S13; suggested colours R/B). The player is a young hillman of a clan that remembers the Forgoil (the "Strawheads" of Rohan) took their land.
 
 | # | Quest | Where | What happens | Duels | Choice / flags |
 | --- | --- | --- | --- | --- | --- |
-| 111 | **Old Grudges** | Dunland Town → Dunlending Village | Late Sep: men from Isengard come with silver, promises and talk of taking back the grasslands. The clans argue. The player has to settle a feud with a rival clan before the clans will listen. | `ME Dunlending Raider` (rival champion) | Take Saruman's silver (+5 corruption, +gold) or go on your clan's honour alone. |
-| 112 | **The Squint-eyed Southerner** | Greenway north → Tharbad → Bree | Saruman wants news of "hobbits" and of the Shire's pipe-weed trade. The player travels up the Greenway to join the southerner in Bree (late Sep, the same days as quest 103). | `ME Ranger of the North` (the Rangers watch the road); at Bree, the Hobbit `ME Hobbit Troublemaker` | Bree: help Ferny's men frighten the inn (+3 corruption) or just listen. |
-| 113 | **Fire on the West-march** | Dunland → the Rohan border | Back south, the player leads a raid on a Rohirrim outpost on the West-march: a Shadow "act victory" that canon doesn't describe. Crebain watch from above. | `ME Rohirrim Rider`, `Crebain` | Spare the herdsmen or burn the steading (+10 corruption, more loot). |
-| 114 | **The Muster of the White Hand** | Isengard | **Cameo / hub:** an audience at Orthanc. Saruman (seen, never commanded) speaks to the clan leaders; the player is sworn to the White Hand. The tower's pinnacle stands empty: rumour of the escaped wizard (Gandalf fled on 18 Sep). | `Uruk-hai` (a test of worth) | Sets `act` = 2. |
+| 111 | **Old Grudges** | Dunland Town → Dunlending Village | Late Sep: men from Isengard come with silver and promises. The clans argue. The player settles a feud with a rival clan so the clans will listen. | `ME Story Clan Champion` | Take Saruman's silver (+5 corruption, gold) or go on your clan's honour alone. |
+| 112 | **Voices in the Hills** | Dunland (several villages) | Persuade the other clans, by word or by duel, to listen to the White Hand **in secret**. One old chief wants nothing to do with "the wizard's gold". | `ME Dunlending Raider` (a chief's champion) | Persuade him (no corruption) or shame him before his clan (+5). |
+| 113 | **Eyes in the Westfold** | Rohan border → a Rohan town | Saruman wants to know how many riders guard the Westfold and the Fords of Isen. The player goes into Rohan as a wool trader. Crebain take the report back. If the Riders grow suspicious, the player has to get away. | `ME Story West-march Rider` (escape on loss, like the Black Rider) | Pay a Rohirrim herdsman for news (gold) or threaten him (+5). |
+| 114 | **The Squint-eyed Southerner** | Greenway → Tharbad → Bree / the Southfarthing | Saruman's man needs an escort north: he buys pipe-weed in the Shire and asks about "hobbits" in Bree. **Crosses the Hobbit arc** (quest 103). | `ME Story Ranger on the Greenway` | At Bree: help frighten the inn (+3) or just listen. |
+| 115 | **A Summons by Night** | Isengard | Late Oct: crebain bring a summons. At night, at the gate of Isengard, the player is received by Saruman himself (seen, never commanded) and sworn to the White Hand in secret. The tower's pinnacle is empty: the grey wizard escaped (18 Sep). | `Uruk-hai` (a test of worth at the gate) | Sets `act` = 2. Act II starts the open war (the Fords of Isen). |
+
+Quest ids for the scaffold change with this revision (113 and 114 swap content, 115 is new); the implementation follows once the Hobbit direction is decided.
 
 ### Work packages after the design is agreed
 
