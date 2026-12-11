@@ -13,7 +13,7 @@ mkdir -p "$ROOT/.me-test/check-home"
 (cd "$ROOT/forge-gui" && java -Duser.home="$ROOT/.me-test/check-home" -Djava.awt.headless=true -cp "$JAR" \
   "$ROOT/tools/middleearth/FlagConditionCheck.java" 2>/dev/null | grep -E "^(OK|FAIL)") || fail=1
 for t in "$HERE"/intro_walkthrough.py "$HERE"/origin_start.py "$HERE"/flags_and_world_state.py \
-         "$HERE"/corruption.py "$HERE"/boss_loss.py "$HERE"/locked_item.py; do
+         "$HERE"/corruption.py "$HERE"/boss_loss.py "$HERE"/locked_item.py "$HERE"/act1_story.py; do
   echo "== $(basename "$t")"
   python3 "$t" || fail=1
 done

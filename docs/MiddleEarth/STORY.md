@@ -1,6 +1,6 @@
 # Middle-earth Adventure: Story Concept
 
-> **Draft v0.4, a working document.** This is the high-level design we refine together before any quest is implemented. Decisions go into the table below. Open points are marked ❓.
+> **Draft v0.6, a working document.** This is the high-level design we refine together before any quest is implemented. Decisions go into the table below. Open points are marked ❓.
 
 ## Decisions so far
 
@@ -17,6 +17,8 @@
 | S9 | **The One Ring is a late-game quest reward**, never a shop item. Two paths: (a) a deeply corrupted Free player takes it from Frodo, as Saruman tried; (b) a Shadow player tracks Frodo down and takes it by force. Very late game only. **Once you hold it, Sauron hunts you**: the endgame becomes survival and pursuit. These are deliberate, non-canon branches that a player only enters through their own choices. | 2026-11-15 |
 | S10 | **First origins:** Hobbit of the Shire (Free) and Dunlending (Shadow). | 2026-11-15 |
 | S11 | **Card rewards stay as they are** (by enemy, not by allegiance): a Hobbit enemy doesn't drop orcs. | 2026-11-15 |
+| S13 | **Act I origins are picked by folk** (user, 2026-12-11): the character creation shows **Folk** (Hobbit, Man, Dunlending, Elf, Dwarf, Wizard), never "race". A Dunlending is a Man with a different background, so it is its own folk entry that reuses the Man sprites. Suggested starter colours: Hobbit G/W, Dunlending R/B; the origin itself does not depend on the colour. | 2026-12-11 |
+| S14 | **The Hobbit origin stays at the margin** (user, 2026-12-11): act I is mostly simple Shire quests around Frodo's departure (his farewell, the riders' questions, the Horn of Buckland); the player never plays Frodo. The Dunlending act I is secret work only (persuading, spying, errands); Saruman's open war starts in act II. | 2026-12-11 |
 | S12 | **The Ring endgame** is a final confrontation, possibly a **boss duel against Sauron himself**. Several dark endings, depending on the outcome and on corruption (see "Ring endgame" below). | 2026-11-15 |
 
 ## Pillars
@@ -51,7 +53,7 @@ The rules: at most about one cameo per act and region; only at the canonical pla
 
 ## Allegiance and origins (S3, converging origins)
 
-A start origin is picked by **race plus starter colour**, and it sets the start region and the first quest arc (2–4 quests). Each origin converges on the act I hub of its allegiance.
+A start origin is picked by **folk** (S13; the engine field is still called `races`), and it sets the start region and the first quest arc (2–4 quests). Each origin converges on the act I hub of its allegiance.
 
 | Origin | Allegiance | Start | Converges at |
 | --- | --- | --- | --- |
@@ -117,6 +119,57 @@ Built on LTR's own mechanic, **"the Ring tempts you"**.
 | The One Ring card in decks | It stays a card (it's in LTR). In fiction it's a *tale of the Ring*. The real Ring never comes into the player's hands. |
 | Fighting allies (Free Peoples duelists) | Framed as tests, contests of skill and honour duels (already the case for Rangers, Rohirrim and Elves). |
 
+## Act I in detail: the first two origins (draft, Phase 3)
+
+> Draft for review. Open questions for the user are marked ❓. **Implemented as a playable scaffold** (folk, origins, story enemies, quests 101–104 and 111–114 with first-draft texts, `tests/act1_story.py`); the texts wait for the user's review of the premises.
+
+Act I runs from about 22 September to 25 October 3018. Both origins are 4 story quests long (about 1–2 hours of play each, side quests not counted). Each arc ends with the act's main milestone, which sets the quest flag `act` to 2.
+
+**Shared design**
+- All story dialog sits in quest stage prologues and epilogues (and enemy `onDefeat` dialogs), so **no POI map has to be edited** and no POI moves. Travel stages point at named POIs (`ME Hobbiton`, `ME Bree`, …).
+- Flags: character `allegiance` (1 = Free, 2 = Shadow) and `origin` (1 = Hobbit, 2 = Dunlending), quest `act` (1 at start).
+- Corruption (quest flag `corruption`, 0..100) only moves through **small, optional choices** in act I (+3 to +10). Nothing in act I forces it.
+- Boss-like canon foes (the Black Riders) are **escapes, not kills**: their duels use `onDefeat` with `noPenalty`, and winning means "you got away", never "you slew a Nazgûl" (pillar 3, "Where Magic gets weird").
+- **The two arcs cross over Saruman's pipe-weed trade** (late September): the Hobbit meets Saruman's southern men in the Southfarthing (quest 103), the Dunlending escorts one of them (quest 114).
+
+### Hobbit of the Shire (Free): "Fear! Fire! Foes!" (v0.6, replaces "A Message for Rivendell")
+
+> User review 2026-12-11: the v0.5 arc was Frodo's own journey with a stranger trailing behind him, and nothing made a lone hobbit leave the Shire. v0.6 keeps the player **in the Shire for most of act I**, close to Frodo's departure but never in his place. Decided by the user (S14): the player is a hobbit at the margin, not Frodo.
+>
+> Canon note: Bilbo's farewell party was on 22 Sep **3001**, 17 years before act I. The canon party that falls into act I is **Frodo's own farewell party at Bag End, 22 Sep 3018** (his 50th birthday, after he sold Bag End to the Sackville-Bagginses).
+
+Start: `ME Hobbiton`, folk Hobbit (suggested colours G/W). The player is a young hobbit from Hobbiton or Bywater: everyday Shire life, with the Shadow arriving at the edges.
+
+| # | Quest | Where | What happens | Duels | Choice / flags |
+| --- | --- | --- | --- | --- | --- |
+| 101 | **A Farewell at Bag End** | Hobbiton, Bywater | ~20–22 Sep. Bag End is sold to the Sackville-Bagginses, and Frodo is "moving to Buckland". The player helps with errands for the move and the farewell party: a dispute with Ted Sandyman at the Bywater mill, Lobelia's complaints. **Cameo:** Frodo's farewell party (Frodo, Sam, Merry, Pippin), the player as a guest or helper, never in the inner circle. | `ME Hobbit Troublemaker` (Ted Sandyman and friends) | — |
+| 102 | **Strange Folk Asking Questions** | Hobbiton → Farmer Maggot's (Marish) | 23–24 Sep: a black rider asks the Gaffer about "Baggins", then shows up at Farmer Maggot's. The player meets a rider on a lane. The duel is a **contest of will**: the rider wants to know where Baggins went. | `ME Story Black Rider Shire` (escape on loss, `noPenalty`) | Tell the rider "Buckland" (+10 corruption: the Shadow's first hook) or hold your tongue. |
+| 103 | **Pipe-weed and Strangers** | Southfarthing (a Shire town) | Late Sep: rough Men from the south hang about the Southfarthing, buying up pipe-weed for Lotho Sackville-Baggins' dealings with Isengard. The Shirriffs are out of their depth. **Crosses the Dunlending arc** (quest 112). | `ME Story Squint-eyed Southerner` / `ME Southern Ruffian` | Take Lotho's money to look away (+5 corruption, gold) or report the men. |
+| 104 | **The Horn of Buckland** | Buckland (Crickhollow) | Night of 29–30 Sep: riders attack the house at Crickhollow. Fatty Bolger flees and the Horn-call of Buckland sounds: "Fear! Fire! Foes! Awake!" The player helps raise Buckland, and the riders break out through the North-gate. | `ME Story Black Rider Shire` (now a fight, not an escape), `ME Barrow-wight`? ❓ | **Choice (user, 2026-12-11):** answer the call to Rivendell (issues 105) or stay and keep watch over the Shire (character flag `shire_watch` = 1, `act` = 2; the player is home to defend the Shire later, e.g. the Scouring). |
+| 105 | **News for Rivendell** (if the player answered the call) | Bree → Rivendell | October: the player carries word east and reaches Rivendell around the Council of Elrond (25 Oct) as one of the many messengers (the hub cameo), and sees Frodo again. | `ME Story Troll of the Trollshaws` | Sets `act` = 2. |
+
+### Dunlending (Shadow): "The White Hand's Silver" (v0.6)
+
+> User review 2026-12-11: the arc fits, but v0.5 went too fast. In act I Saruman is **not yet openly at war with Rohan** (the first battle at the Fords of Isen is in February 3019, act II). So act I is about **secret** work: persuading the clans, spying, quiet errands. No open raid on Rohan, no open muster at Isengard. The crebain are Saruman's spies and messengers, not a duel.
+
+Start: `ME Dunland Town`, folk **Dunlending** (S13; suggested colours R/B). The player is a young hillman of a clan that remembers the Forgoil (the "Strawheads" of Rohan) took their land.
+
+| # | Quest | Where | What happens | Duels | Choice / flags |
+| --- | --- | --- | --- | --- | --- |
+| 111 | **Old Grudges** | Dunland Town → Dunlending Village | Late Sep: men from Isengard come with silver and promises. The clans argue. The player settles a feud with a rival clan so the clans will listen. | `ME Story Clan Champion` | Take Saruman's silver (+5 corruption, gold) or go on your clan's honour alone. |
+| 112 | **Voices in the Hills** | Dunland (several villages) | Persuade the other clans, by word or by duel, to listen to the White Hand **in secret**. One old chief wants nothing to do with "the wizard's gold". | `ME Dunlending Raider` (a chief's champion) | Persuade him (no corruption) or shame him before his clan (+5). |
+| 113 | **Eyes in the Westfold** | Rohan border → a Rohan town | Saruman wants to know how many riders guard the Westfold and the Fords of Isen. The player goes into Rohan as a wool trader. Crebain take the report back. If the Riders grow suspicious, the player has to get away. | `ME Story West-march Rider` (escape on loss, like the Black Rider) | Pay a Rohirrim herdsman for news (gold) or threaten him (+5). |
+| 114 | **The Squint-eyed Southerner** | Greenway → Tharbad → Bree / the Southfarthing | Saruman's man needs an escort north: he buys pipe-weed in the Shire and asks about "hobbits" in Bree. **Crosses the Hobbit arc** (quest 103). | `ME Story Ranger on the Greenway` | At Bree: help frighten the inn (+3) or just listen. |
+| 115 | **A Summons by Night** | Isengard | Late Oct: crebain bring a summons. At night, at the gate of Isengard, the player is received by Saruman himself (seen, never commanded) and sworn to the White Hand in secret. The tower's pinnacle is empty: the grey wizard escaped (18 Sep). | `Uruk-hai` (a test of worth at the gate) | Sets `act` = 2. Act II starts the open war (the Fords of Isen). |
+
+Implemented in the scaffold (quests 101–105, 111–115, first-draft texts).
+
+### Work packages after the design is agreed
+
+1. **Data:** two origins in `config.json`, 8 story quests (101–104, 111–114) in `quests.json` with dialogs, `onDefeat` escape dialogs for the Black Rider (a quest variant enemy so normal spawns stay as they are), the act flag. The folk `Dunlending` in `heroes.json`. ✅ (scaffold)
+2. **Tests:** one dev-API test per origin that walks the arc with `flag set` and `teleport`, plus `check.sh`.
+3. **Later:** act switching (enemy overrides by `act`), shop stock per act, custom cards (S6).
+
 ## Out of scope for now
 
 - *The Hobbit* campaign (2941): the same map, a different world state (Smaug alive, Erebor occupied, Lake-town standing, the Necromancer in Dol Guldur), HOB-based starters. After the first LOTR origins work.
@@ -126,4 +179,4 @@ Built on LTR's own mechanic, **"the Ring tempts you"**.
 
 1. Refine the Ring endgame table (S12) when act III is designed.
 2. **Engine capability audit:** what the quest system supports today (stages, flags, dialogs, map flags, POI changes) and what world-state switching per act needs (biome enemy lists per flag, town variants, shop stock per flag). That tells us which parts are data and which need engine work.
-3. Then: write act I for the first two origins in detail (quest list, cameo, hub), and plan the work packages.
+3. ~~Write act I for the first two origins in detail~~: drafted in "Act I in detail" (v0.5), waiting for the user's review. Then implement the work packages listed there.

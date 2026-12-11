@@ -410,6 +410,8 @@ Any Tiled object with a `type` (enemy, dialog NPC, shop, inn, portal, entry, rew
 - `respawnPOI` (default: `startPOI`) replaces `Spawn` as the place a defeat at 0 life sends the player. The origin name and respawn POI are saved (`originName`, `respawnPOI`); older saves fall back to `Spawn`.
 - New Game+ restarts the save's origin (saves without one: `Spawn` + quest 28).
 - **No `origins` = upstream start** (POI `Spawn`, quest 28). The same applies when no origin matches.
+- Middle-earth (Act I): `Hobbit of the Shire` (folk Hobbit → Hobbiton, quest 101) and `Dunlending` (folk Dunlending → Dunland Town, quest 111) come first and match by folk only; other folk get `Wizard's Hollow`. Tests that want the old start create a **Man**. The plane's `ui/new_game*.json` label the race picker "Folk".
+- Story quests target places by `Story*` quest tags on the POI entries (e.g. `StoryBree`) with `anyPOI: true`, so generic POIs placed several times (Shire towns) all count. Story duels use quest-only enemies `ME Story …` (spawnRate 0) via `Hunt` stages; a Hunt target that wins comes back (fork fix).
 - `hidden: true` origins are only used by name: `gamectl.py newgame --origin Test` (dev API `/newGame {origin}`). Middle-earth has `Wizard's Hollow` (today's start) and the hidden test origin `Test` (Hobbiton, fixture quest 9001).
 
 #### HUD status flags (`config.json` → `statusFlags[]`)

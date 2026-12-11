@@ -37463,5 +37463,718 @@
         ]
       }
     }
+  },
+  {
+    "name": "ME Story Ted Sandyman",
+    "nameOverride": "Ted Sandyman",
+    "sprite": "sprites/enemy/humanoid/human/peasant/farmer.atlas",
+    "deck": [
+      "decks/enemy/free/hobbit_troublemakers.dck"
+    ],
+    "ai": "",
+    "randomizeDeck": true,
+    "spawnRate": 0,
+    "difficulty": 0.1,
+    "speed": 28,
+    "scale": 0.8,
+    "life": 9,
+    "rewards": [
+      {
+        "type": "deckCard",
+        "probability": 1,
+        "count": 1,
+        "addMaxCount": 2,
+        "rarity": [
+          "common",
+          "uncommon"
+        ]
+      },
+      {
+        "type": "deckCard",
+        "probability": 0.5,
+        "count": 1,
+        "addMaxCount": 1,
+        "rarity": [
+          "uncommon"
+        ],
+        "cardTypes": [
+          "Creature",
+          "Artifact",
+          "Enchantment",
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      {
+        "type": "deckCard",
+        "probability": 0.15,
+        "count": 1,
+        "rarity": [
+          "rare"
+        ],
+        "cardTypes": [
+          "Creature",
+          "Artifact",
+          "Enchantment",
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      {
+        "type": "gold",
+        "probability": 0.5,
+        "count": 10,
+        "addMaxCount": 40
+      },
+      {
+        "type": "item",
+        "probability": 0.1,
+        "count": 1,
+        "itemName": "Longbottom Leaf"
+      }
+    ],
+    "colors": "GW",
+    "questTags": [
+      "MiddleEarth",
+      "Story",
+      "StoryTedSandyman"
+    ]
+  },
+  {
+    "name": "ME Story Black Rider Shire",
+    "sprite": "sprites/enemy/humanoid/human/knight/death_knight_2.atlas",
+    "deck": [
+      "decks/enemy/shadow/black_rider_shire.dck"
+    ],
+    "ai": "",
+    "randomizeDeck": false,
+    "spawnRate": 0,
+    "difficulty": 0.8,
+    "speed": 30,
+    "life": 8,
+    "rewards": [
+      {
+        "type": "deckCard",
+        "probability": 1,
+        "count": 2,
+        "addMaxCount": 2,
+        "rarity": [
+          "common",
+          "uncommon"
+        ]
+      },
+      {
+        "type": "gold",
+        "probability": 0.7,
+        "count": 20,
+        "addMaxCount": 80
+      },
+      {
+        "type": "card",
+        "probability": 0.5,
+        "count": 1,
+        "colors": [
+          "Black"
+        ],
+        "rarity": [
+          "uncommon",
+          "rare"
+        ]
+      },
+      {
+        "type": "shards",
+        "probability": 0.5,
+        "count": 1,
+        "addMaxCount": 2
+      },
+      {
+        "type": "card",
+        "probability": 0.5,
+        "count": 1,
+        "subTypes": [
+          "Wraith"
+        ],
+        "cardTypes": [
+          "Creature"
+        ]
+      }
+    ],
+    "colors": "B",
+    "questTags": [
+      "MiddleEarth",
+      "Story",
+      "StoryRiderShire"
+    ],
+    "nameOverride": "Black Rider",
+    "onDefeat": {
+      "noPenalty": true,
+      "dialog": {
+        "text": "The rider's will presses on you like cold water. You stumble off the lane and lie flat in a ditch under the hedge. Hoofs pass, stop, and slowly go on. It has not found you, but it is still out there.",
+        "options": [
+          {
+            "name": "(Wait until the hoofs are gone, then creep on.)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "ME Story Squint-eyed Southerner",
+    "nameOverride": "Squint-eyed Southerner",
+    "sprite": "sprites/enemy/humanoid/human/bandit/bandit.atlas",
+    "deck": [
+      "decks/enemy/free/southern_ruffians.dck"
+    ],
+    "ai": "",
+    "randomizeDeck": true,
+    "spawnRate": 0,
+    "difficulty": 0.1,
+    "speed": 25,
+    "life": 11,
+    "rewards": [
+      {
+        "type": "deckCard",
+        "probability": 1,
+        "count": 1,
+        "addMaxCount": 2,
+        "rarity": [
+          "common",
+          "uncommon"
+        ]
+      },
+      {
+        "type": "deckCard",
+        "probability": 0.5,
+        "count": 1,
+        "addMaxCount": 1,
+        "rarity": [
+          "uncommon"
+        ],
+        "cardTypes": [
+          "Creature",
+          "Artifact",
+          "Enchantment",
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      {
+        "type": "deckCard",
+        "probability": 0.15,
+        "count": 1,
+        "rarity": [
+          "rare"
+        ],
+        "cardTypes": [
+          "Creature",
+          "Artifact",
+          "Enchantment",
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      {
+        "type": "gold",
+        "probability": 0.5,
+        "count": 10,
+        "addMaxCount": 40
+      }
+    ],
+    "colors": "BR",
+    "questTags": [
+      "MiddleEarth",
+      "Story",
+      "StorySoutherner"
+    ]
+  },
+  {
+    "name": "ME Story Rider at Crickhollow",
+    "sprite": "sprites/enemy/humanoid/human/knight/death_knight_2.atlas",
+    "deck": [
+      "decks/enemy/shadow/black_rider_shire.dck"
+    ],
+    "ai": "",
+    "randomizeDeck": false,
+    "spawnRate": 0,
+    "difficulty": 0.8,
+    "speed": 30,
+    "life": 10,
+    "rewards": [
+      {
+        "type": "deckCard",
+        "probability": 1,
+        "count": 2,
+        "addMaxCount": 2,
+        "rarity": [
+          "common",
+          "uncommon"
+        ]
+      },
+      {
+        "type": "gold",
+        "probability": 0.7,
+        "count": 20,
+        "addMaxCount": 80
+      },
+      {
+        "type": "card",
+        "probability": 0.5,
+        "count": 1,
+        "colors": [
+          "Black"
+        ],
+        "rarity": [
+          "uncommon",
+          "rare"
+        ]
+      },
+      {
+        "type": "shards",
+        "probability": 0.5,
+        "count": 1,
+        "addMaxCount": 2
+      },
+      {
+        "type": "card",
+        "probability": 0.5,
+        "count": 1,
+        "subTypes": [
+          "Wraith"
+        ],
+        "cardTypes": [
+          "Creature"
+        ]
+      }
+    ],
+    "colors": "B",
+    "questTags": [
+      "MiddleEarth",
+      "Story",
+      "StoryRiderCrickhollow"
+    ],
+    "nameOverride": "Black Rider"
+  },
+  {
+    "name": "ME Story Troll of the Trollshaws",
+    "sprite": "sprites/enemy/giant/troll.atlas",
+    "deck": [
+      "decks/enemy/shadow/stone_troll.dck"
+    ],
+    "ai": "",
+    "randomizeDeck": false,
+    "spawnRate": 0,
+    "difficulty": 0.6,
+    "speed": 18,
+    "life": 12,
+    "rewards": [
+      {
+        "type": "deckCard",
+        "probability": 1,
+        "count": 2,
+        "addMaxCount": 2,
+        "rarity": [
+          "common",
+          "uncommon"
+        ]
+      },
+      {
+        "type": "gold",
+        "probability": 0.7,
+        "count": 20,
+        "addMaxCount": 80
+      },
+      {
+        "type": "card",
+        "probability": 0.5,
+        "count": 1,
+        "colors": [
+          "Black",
+          "Green"
+        ],
+        "rarity": [
+          "uncommon",
+          "rare"
+        ]
+      },
+      {
+        "type": "shards",
+        "probability": 0.5,
+        "count": 1,
+        "addMaxCount": 2
+      },
+      {
+        "type": "card",
+        "probability": 0.5,
+        "count": 1,
+        "subTypes": [
+          "Troll"
+        ],
+        "cardTypes": [
+          "Creature"
+        ]
+      }
+    ],
+    "colors": "BG",
+    "questTags": [
+      "MiddleEarth",
+      "Story",
+      "StoryTrollshawsTroll"
+    ],
+    "nameOverride": "Troll of the Trollshaws"
+  },
+  {
+    "name": "ME Story Clan Champion",
+    "nameOverride": "Champion of the Rival Clan",
+    "sprite": "sprites/enemy/humanoid/human/barbarian/barbarian.atlas",
+    "deck": [
+      "decks/enemy/free/dunlendings.dck"
+    ],
+    "ai": "",
+    "randomizeDeck": true,
+    "spawnRate": 0,
+    "difficulty": 0.1,
+    "speed": 26,
+    "life": 12,
+    "rewards": [
+      {
+        "type": "deckCard",
+        "probability": 1,
+        "count": 1,
+        "addMaxCount": 2,
+        "rarity": [
+          "common",
+          "uncommon"
+        ]
+      },
+      {
+        "type": "deckCard",
+        "probability": 0.5,
+        "count": 1,
+        "addMaxCount": 1,
+        "rarity": [
+          "uncommon"
+        ],
+        "cardTypes": [
+          "Creature",
+          "Artifact",
+          "Enchantment",
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      {
+        "type": "deckCard",
+        "probability": 0.15,
+        "count": 1,
+        "rarity": [
+          "rare"
+        ],
+        "cardTypes": [
+          "Creature",
+          "Artifact",
+          "Enchantment",
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      {
+        "type": "gold",
+        "probability": 0.5,
+        "count": 10,
+        "addMaxCount": 40
+      }
+    ],
+    "colors": "BR",
+    "questTags": [
+      "MiddleEarth",
+      "Story",
+      "StoryClanChampion"
+    ]
+  },
+  {
+    "name": "ME Story Old Chief Champion",
+    "nameOverride": "Old Chief's Champion",
+    "sprite": "sprites/enemy/humanoid/human/barbarian/barbarian.atlas",
+    "deck": [
+      "decks/enemy/free/dunlendings.dck"
+    ],
+    "ai": "",
+    "randomizeDeck": true,
+    "spawnRate": 0,
+    "difficulty": 0.1,
+    "speed": 26,
+    "life": 13,
+    "rewards": [
+      {
+        "type": "deckCard",
+        "probability": 1,
+        "count": 1,
+        "addMaxCount": 2,
+        "rarity": [
+          "common",
+          "uncommon"
+        ]
+      },
+      {
+        "type": "deckCard",
+        "probability": 0.5,
+        "count": 1,
+        "addMaxCount": 1,
+        "rarity": [
+          "uncommon"
+        ],
+        "cardTypes": [
+          "Creature",
+          "Artifact",
+          "Enchantment",
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      {
+        "type": "deckCard",
+        "probability": 0.15,
+        "count": 1,
+        "rarity": [
+          "rare"
+        ],
+        "cardTypes": [
+          "Creature",
+          "Artifact",
+          "Enchantment",
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      {
+        "type": "gold",
+        "probability": 0.5,
+        "count": 10,
+        "addMaxCount": 40
+      }
+    ],
+    "colors": "BR",
+    "questTags": [
+      "MiddleEarth",
+      "Story",
+      "StoryOldChiefChampion"
+    ]
+  },
+  {
+    "name": "ME Story Westfold Rider",
+    "nameOverride": "Rider of the Westfold",
+    "sprite": "sprites/enemy/humanoid/human/knight/cavalier.atlas",
+    "deck": [
+      "decks/enemy/free/rohirrim_riders.dck"
+    ],
+    "ai": "",
+    "randomizeDeck": true,
+    "spawnRate": 0,
+    "difficulty": 0.5,
+    "speed": 36,
+    "life": 13,
+    "rewards": [
+      {
+        "type": "deckCard",
+        "probability": 1,
+        "count": 2,
+        "addMaxCount": 3
+      },
+      {
+        "type": "deckCard",
+        "probability": 0.5,
+        "count": 1,
+        "addMaxCount": 1,
+        "rarity": [
+          "uncommon",
+          "rare"
+        ],
+        "cardTypes": [
+          "Creature",
+          "Artifact",
+          "Enchantment",
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      {
+        "type": "card",
+        "probability": 0.25,
+        "count": 1,
+        "colors": [
+          "Red",
+          "White"
+        ],
+        "rarity": [
+          "rare"
+        ]
+      },
+      {
+        "type": "gold",
+        "probability": 0.7,
+        "count": 10,
+        "addMaxCount": 70
+      },
+      {
+        "type": "item",
+        "probability": 0.08,
+        "count": 1,
+        "itemName": "Rohirrim Shield"
+      }
+    ],
+    "colors": "RW",
+    "questTags": [
+      "MiddleEarth",
+      "Story",
+      "StoryWestfoldRider"
+    ],
+    "onDefeat": {
+      "noPenalty": true,
+      "dialog": {
+        "text": "The rider's spear is at your throat, but you are only a wool trader who lost his way, and you have the bale to prove it. He lets you go with a warning. He will be watching for you now.",
+        "options": [
+          {
+            "name": "(Slip away and try again later.)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "ME Story Ranger on the Greenway",
+    "nameOverride": "Ranger on the Greenway",
+    "sprite": "sprites/enemy/humanoid/human/archer/bowmandefender.atlas",
+    "deck": [
+      "decks/enemy/free/ranger_north.dck"
+    ],
+    "ai": "",
+    "randomizeDeck": true,
+    "spawnRate": 0,
+    "difficulty": 0.5,
+    "speed": 30,
+    "life": 12,
+    "rewards": [
+      {
+        "type": "deckCard",
+        "probability": 1,
+        "count": 2,
+        "addMaxCount": 3
+      },
+      {
+        "type": "deckCard",
+        "probability": 0.5,
+        "count": 1,
+        "addMaxCount": 1,
+        "rarity": [
+          "uncommon",
+          "rare"
+        ],
+        "cardTypes": [
+          "Creature",
+          "Artifact",
+          "Enchantment",
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      {
+        "type": "card",
+        "probability": 0.25,
+        "count": 1,
+        "colors": [
+          "Green",
+          "White"
+        ],
+        "rarity": [
+          "rare"
+        ]
+      },
+      {
+        "type": "gold",
+        "probability": 0.7,
+        "count": 10,
+        "addMaxCount": 70
+      },
+      {
+        "type": "item",
+        "probability": 0.08,
+        "count": 1,
+        "itemName": "Ranger Blade"
+      }
+    ],
+    "colors": "GW",
+    "questTags": [
+      "MiddleEarth",
+      "Story",
+      "StoryGreenwayRanger"
+    ]
+  },
+  {
+    "name": "ME Story Uruk of the Gate",
+    "sprite": "sprites/enemy/humanoid/orc/orc_warrior.atlas",
+    "deck": [
+      "decks/enemy/shadow/uruk_hai.dck"
+    ],
+    "ai": "",
+    "randomizeDeck": false,
+    "spawnRate": 0,
+    "difficulty": 0.3,
+    "speed": 25,
+    "life": 13,
+    "rewards": [
+      {
+        "type": "deckCard",
+        "probability": 1,
+        "count": 2,
+        "addMaxCount": 2,
+        "rarity": [
+          "common",
+          "uncommon"
+        ]
+      },
+      {
+        "type": "gold",
+        "probability": 0.7,
+        "count": 20,
+        "addMaxCount": 80
+      },
+      {
+        "type": "card",
+        "probability": 0.5,
+        "count": 1,
+        "colors": [
+          "Black",
+          "Red"
+        ],
+        "rarity": [
+          "uncommon",
+          "rare"
+        ]
+      },
+      {
+        "type": "shards",
+        "probability": 0.5,
+        "count": 1,
+        "addMaxCount": 2
+      },
+      {
+        "type": "card",
+        "probability": 0.5,
+        "count": 1,
+        "subTypes": [
+          "Orc"
+        ],
+        "cardTypes": [
+          "Creature"
+        ]
+      }
+    ],
+    "colors": "BR",
+    "questTags": [
+      "MiddleEarth",
+      "Story",
+      "StoryGateUruk"
+    ],
+    "nameOverride": "Uruk of the Gate"
   }
 ]
