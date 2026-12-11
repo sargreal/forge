@@ -1,6 +1,6 @@
 # Middle-earth Adventure: Story Concept
 
-> **Draft v0.4, a working document.** This is the high-level design we refine together before any quest is implemented. Decisions go into the table below. Open points are marked ❓.
+> **Draft v0.5, a working document.** This is the high-level design we refine together before any quest is implemented. Decisions go into the table below. Open points are marked ❓.
 
 ## Decisions so far
 
@@ -117,6 +117,47 @@ Built on LTR's own mechanic, **"the Ring tempts you"**.
 | The One Ring card in decks | It stays a card (it's in LTR). In fiction it's a *tale of the Ring*. The real Ring never comes into the player's hands. |
 | Fighting allies (Free Peoples duelists) | Framed as tests, contests of skill and honour duels (already the case for Rangers, Rohirrim and Elves). |
 
+## Act I in detail: the first two origins (draft, Phase 3)
+
+> Draft for review. Open questions for the user are marked ❓. Nothing here is implemented yet.
+
+Act I runs from about 22 September to 25 October 3018. Both origins are 4 story quests long (about 1–2 hours of play each, side quests not counted). Each arc ends with the act's main milestone, which sets the quest flag `act` to 2.
+
+**Shared design**
+- All story dialog sits in quest stage prologues and epilogues (and enemy `onDefeat` dialogs), so **no POI map has to be edited** and no POI moves. Travel stages point at named POIs (`ME Hobbiton`, `ME Bree`, …).
+- Flags: character `allegiance` (1 = Free, 2 = Shadow) and `origin` (1 = Hobbit, 2 = Dunlending), quest `act` (1 at start).
+- Corruption (quest flag `corruption`, 0..100) only moves through **small, optional choices** in act I (+3 to +10). Nothing in act I forces it.
+- Boss-like canon foes (the Black Riders) are **escapes, not kills**: their duels use `onDefeat` with `noPenalty`, and winning means "you got away", never "you slew a Nazgûl" (pillar 3, "Where Magic gets weird").
+- **The two arcs cross in Bree** (late September): the Hobbit sees Saruman's southerners at work; the Dunlending *is* one of them. Each side duels the other side's people there (a southern ruffian, a Ranger).
+
+### Hobbit of the Shire (Free): "A Message for Rivendell"
+
+Start: `ME Hobbiton`, race Hobbit (❓ colours). The player is a young hobbit with a reputation for wandering, the kind of hobbit the Shire mutters about.
+
+| # | Quest | Where | What happens | Duels | Choice / flags |
+| --- | --- | --- | --- | --- | --- |
+| 101 | **Strange Folk Asking Questions** | Hobbiton → Shire Town | 22–23 Sep: a black-cloaked rider asks the Gaffer about "Baggins". The Shirriffs laugh it off. The player goes to warn the hobbits east of the Water. On the road a rider sniffs at the hedges (escape duel). | `Black Rider` (escape, `noPenalty`); a `Hobbit Troublemaker` for practice | — |
+| 102 | **The Ferry and the Forest** | Shire Town → Old Forest → Barrow-downs | **Cameo:** 25 Sep, the Black Riders at the Bucklebury Ferry, seen from the far bank as the ferry pulls away. The East Road is watched, so the player goes through the Old Forest and over the Barrow-downs. | `ME Barrow-wight` | The wight's hoard: take the gold (+5 corruption, +gold) or leave it. `ME Bombadils House` as an optional rest. |
+| 103 | **The Sign of the Prancing Pony** | Bree | 29–30 Sep: Bree is uneasy. A glimpse of a weather-beaten Ranger in a corner (Strider, rumour only). Bill Ferny and a squint-eyed southerner are buying news of hobbits. The player learns the southerners come from Saruman's side of the mountains. | `ME Bill Ferny`, `ME Southern Ruffian` | Ferny offers silver for the player's news (+5 corruption) or the player refuses. Either way he now knows the player's face. |
+| 104 | **The Last Homely House** | Weathertop → Trollshaws → Rivendell | Early–mid Oct: the burnt marks on Weathertop, stone trolls in the Trollshaws, a glimpse of a white horse on the road (Glorfindel, rumour). **Hub:** Rivendell. **Cameo:** 25 Oct, the player is among the many messengers in Rivendell on the day of the Council of Elrond, outside the council itself. The news of Saruman's southerners matters a little. | `Troll` / `Stone Troll` in the Trollshaws; `ME Elf-lord of Rivendell` (an honour duel to be received) | Sets `act` = 2. Rivendell offers a small corruption cleansing (Elrond's house). |
+
+### Dunlending (Shadow): "The White Hand's Silver"
+
+Start: `ME Dunland Town`. ❓ race: a new race **Dunlending** (reuses the Man sprite) or **Man** with chosen colours. The player is a young hillman of a clan that remembers the Forgoil (the "Strawheads" of Rohan) took their land.
+
+| # | Quest | Where | What happens | Duels | Choice / flags |
+| --- | --- | --- | --- | --- | --- |
+| 111 | **Old Grudges** | Dunland Town → Dunlending Village | Late Sep: men from Isengard come with silver, promises and talk of taking back the grasslands. The clans argue. The player has to settle a feud with a rival clan before the clans will listen. | `ME Dunlending Raider` (rival champion) | Take Saruman's silver (+5 corruption, +gold) or go on your clan's honour alone. |
+| 112 | **The Squint-eyed Southerner** | Greenway north → Tharbad → Bree | Saruman wants news of "hobbits" and of the Shire's pipe-weed trade. The player travels up the Greenway to join the southerner in Bree (late Sep, the same days as quest 103). | `ME Ranger of the North` (the Rangers watch the road); at Bree, the Hobbit `ME Hobbit Troublemaker` | Bree: help Ferny's men frighten the inn (+3 corruption) or just listen. |
+| 113 | **Fire on the West-march** | Dunland → the Rohan border | Back south, the player leads a raid on a Rohirrim outpost on the West-march: a Shadow "act victory" that canon doesn't describe. Crebain watch from above. | `ME Rohirrim Rider`, `Crebain` | Spare the herdsmen or burn the steading (+10 corruption, more loot). |
+| 114 | **The Muster of the White Hand** | Isengard | **Cameo / hub:** an audience at Orthanc. Saruman (seen, never commanded) speaks to the clan leaders; the player is sworn to the White Hand. The tower's pinnacle stands empty: rumour of the escaped wizard (Gandalf fled on 18 Sep). | `Uruk-hai` (a test of worth) | Sets `act` = 2. |
+
+### Work packages after the design is agreed
+
+1. **Data:** two origins in `config.json`, 8 story quests (101–104, 111–114) in `quests.json` with dialogs, `onDefeat` escape dialogs for the Black Rider (a quest variant enemy so normal spawns stay as they are), the act flag. Possibly a `Dunlending` race in `heroes.json`.
+2. **Tests:** one dev-API test per origin that walks the arc with `flag set` and `teleport`, plus `check.sh`.
+3. **Later:** act switching (enemy overrides by `act`), shop stock per act, custom cards (S6).
+
 ## Out of scope for now
 
 - *The Hobbit* campaign (2941): the same map, a different world state (Smaug alive, Erebor occupied, Lake-town standing, the Necromancer in Dol Guldur), HOB-based starters. After the first LOTR origins work.
@@ -126,4 +167,4 @@ Built on LTR's own mechanic, **"the Ring tempts you"**.
 
 1. Refine the Ring endgame table (S12) when act III is designed.
 2. **Engine capability audit:** what the quest system supports today (stages, flags, dialogs, map flags, POI changes) and what world-state switching per act needs (biome enemy lists per flag, town variants, shop stock per flag). That tells us which parts are data and which need engine work.
-3. Then: write act I for the first two origins in detail (quest list, cameo, hub), and plan the work packages.
+3. ~~Write act I for the first two origins in detail~~: drafted in "Act I in detail" (v0.5), waiting for the user's review. Then implement the work packages listed there.
